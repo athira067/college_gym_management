@@ -1,0 +1,7 @@
+com\gym\Launcher.class
+com\gym\config\MongoConfig.class
+com\gym\routes\AttendanceRoutes.class
+com\gym\routes\UserRoutes.class
+com\gym\config\MailService.class
+com\gym\MainVerticle.class
+com\gym\routes\AuthRoutes.class
