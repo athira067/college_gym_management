@@ -541,6 +541,71 @@ router.get("/trainer/dashboard").handler(ctx -> {
 
 });
 // ====================================
+// USER SUBSCRIPTION API
+// ====================================
+
+router.get("/user/subscription/:userId").handler(ctx -> {
+
+    String userId =
+        ctx.pathParam("userId");
+
+    MongoClient mongo =
+        MongoConfig.getMongoClient();
+
+    mongo.findOne(
+
+        "users",
+
+        new JsonObject()
+            .put(
+                "userId",
+                userId
+            ),
+
+        null,
+
+        result -> {
+
+            if(result.succeeded()) {
+
+                JsonObject user =
+                    result.result();
+
+                ctx.response()
+
+                    .putHeader(
+                        "content-type",
+                        "application/json"
+                    )
+
+                    .end(
+
+                        user.getJsonObject(
+                            "activeSubscription"
+                        ).encode()
+
+                    );
+
+            }
+
+            else {
+
+                ctx.response()
+
+                    .setStatusCode(500)
+
+                    .end(
+                        "Subscription Fetch Failed"
+                    );
+
+            }
+
+        }
+
+    );
+
+});
+// ====================================
 // LIVE GYM ACTIVITY API
 // ====================================
 
