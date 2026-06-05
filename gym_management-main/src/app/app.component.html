@@ -1,0 +1,6 @@
+<app-login *ngIf="!authService.isLoggedIn"></app-login>
+
+<div *ngIf="authService.isLoggedIn">
+  <app-member-dashboard *ngIf="navService.currentTab === 'dashboard'"></app-member-dashboard>
+  <app-subscription *ngIf="navService.currentTab === 'subscription'"></app-subscription>
+</div>

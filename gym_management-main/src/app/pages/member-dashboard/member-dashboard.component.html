@@ -1,0 +1,64 @@
+<div class="h-screen bg-[#020B22] text-white overflow-hidden">
+
+  <div class="flex h-full">
+
+    <!-- SIDEBAR -->
+    <app-sidebar></app-sidebar>
+
+    <!-- MAIN CONTENT -->
+    <div class="flex-1 px-5 py-4 overflow-hidden">
+
+      <!-- WELCOME BANNER -->
+      <app-welcome-banner></app-welcome-banner>
+
+      <!-- STATS -->
+      <div class="grid grid-cols-4 gap-3 mt-3">
+
+        <app-stat-card
+          title="CURRENTLY INSIDE"
+          value="18"
+          icon="activity">
+        </app-stat-card>
+
+        <app-stat-card
+  title="TOTAL VISITS"
+  [value]="totalVisits"
+  icon="users">
+</app-stat-card>
+
+        <app-stat-card
+  title="VISITS THIS MONTH"
+  [value]="monthlyVisits"
+  icon="pulse">
+</app-stat-card>
+
+        <app-stat-card
+  title="AVG. DURATION"
+  [value]="avgDuration + ' min'"
+  icon="timer">
+</app-stat-card>
+
+      </div>
+
+      <!-- LOWER SECTION -->
+      <div class="grid grid-cols-12 gap-3 mt-2 h-[44vh]">
+
+        <!-- CHART -->
+        <div class="col-span-8 h-full">
+          <app-weekly-chart></app-weekly-chart>
+        </div>
+
+        <!-- MEMBERSHIP CARD -->
+        <!-- MEMBERSHIP CARD -->
+<div class="col-span-4 h-full">
+  <app-membership-card
+    [subscription]="subscription">
+  </app-membership-card>
+</div>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

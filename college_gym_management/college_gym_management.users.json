@@ -1,0 +1,5622 @@
+[{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f0"
+  },
+  "name": "Akhil Shetty",
+  "email": "24ma001@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MA001",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 149,
+    "monthlyVisits": 29,
+    "avgDurationMinutes": 95,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0001",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f1"
+  },
+  "name": "Arjun Nair",
+  "email": "24mba002@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA002",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 40,
+    "monthlyVisits": 9,
+    "avgDurationMinutes": 83,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0002",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f2"
+  },
+  "name": "Arjun Sharma",
+  "email": "25ma003@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MA003",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 37,
+    "monthlyVisits": 1,
+    "avgDurationMinutes": 80,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0003",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f3"
+  },
+  "name": "Priya Nair",
+  "email": "23bba004@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BBA004",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 15,
+    "monthlyVisits": 9,
+    "avgDurationMinutes": 71,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0004",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f4"
+  },
+  "name": "Ananya Shetty",
+  "email": "25bcom005@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25BCOM005",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 155,
+    "monthlyVisits": 20,
+    "avgDurationMinutes": 55,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0005",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f5"
+  },
+  "name": "Nithin Kumar",
+  "email": "23bca006@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BCA006",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 54,
+    "monthlyVisits": 10,
+    "avgDurationMinutes": 69,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0006",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f6"
+  },
+  "name": "Akhil Sharma",
+  "email": "24ma007@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MA007",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 165,
+    "monthlyVisits": 25,
+    "avgDurationMinutes": 91,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0007",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f7"
+  },
+  "name": "Priya Rao",
+  "email": "24ma008@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MA008",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 143,
+    "monthlyVisits": 8,
+    "avgDurationMinutes": 45,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0008",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f8"
+  },
+  "name": "Divya Kumar",
+  "email": "23ma009@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MA009",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 15,
+    "monthlyVisits": 3,
+    "avgDurationMinutes": 65,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0009",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689f9"
+  },
+  "name": "Arjun Das",
+  "email": "23bca010@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BCA010",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 129,
+    "monthlyVisits": 25,
+    "avgDurationMinutes": 97,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0010",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689fa"
+  },
+  "name": "Deepak Patil",
+  "email": "25msc011@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MSC011",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 175,
+    "monthlyVisits": 25,
+    "avgDurationMinutes": 62,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0011",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689fb"
+  },
+  "name": "Megha Shetty",
+  "email": "25mca012@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MCA012",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 117,
+    "monthlyVisits": 12,
+    "avgDurationMinutes": 49,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0012",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689fc"
+  },
+  "name": "Divya Kumar",
+  "email": "23ma013@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MA013",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 166,
+    "monthlyVisits": 13,
+    "avgDurationMinutes": 62,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0013",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689fd"
+  },
+  "name": "Kiran Kumar",
+  "email": "24bcom014@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24BCOM014",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 91,
+    "monthlyVisits": 9,
+    "avgDurationMinutes": 51,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0014",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689fe"
+  },
+  "name": "Deepak Patil",
+  "email": "25bcom015@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25BCOM015",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 193,
+    "monthlyVisits": 25,
+    "avgDurationMinutes": 76,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0015",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d689ff"
+  },
+  "name": "Rahul Patil",
+  "email": "25bba016@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25BBA016",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 14,
+    "monthlyVisits": 5,
+    "avgDurationMinutes": 95,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0016",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a00"
+  },
+  "name": "Arjun Patil",
+  "email": "22mca017@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MCA017",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 12,
+    "monthlyVisits": 15,
+    "avgDurationMinutes": 104,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0017",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a01"
+  },
+  "name": "Sneha Prasad",
+  "email": "22mba018@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MBA018",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 192,
+    "monthlyVisits": 10,
+    "avgDurationMinutes": 92,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0018",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a02"
+  },
+  "name": "Akhil Rao",
+  "email": "25msc019@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MSC019",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 197,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 49,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0019",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a03"
+  },
+  "name": "Priya Sharma",
+  "email": "23bcom020@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BCOM020",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 36,
+    "monthlyVisits": 14,
+    "avgDurationMinutes": 50,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0020",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a04"
+  },
+  "name": "Arjun Patil",
+  "email": "23bba021@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BBA021",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 105,
+    "monthlyVisits": 29,
+    "avgDurationMinutes": 59,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0021",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a05"
+  },
+  "name": "Sneha Kumar",
+  "email": "24bca022@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24BCA022",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 39,
+    "monthlyVisits": 14,
+    "avgDurationMinutes": 83,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0022",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a06"
+  },
+  "name": "Asha Rao",
+  "email": "23mba023@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MBA023",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 35,
+    "monthlyVisits": 20,
+    "avgDurationMinutes": 63,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0023",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a07"
+  },
+  "name": "Ramesh Rao",
+  "email": "23msc024@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MSC024",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 198,
+    "monthlyVisits": 14,
+    "avgDurationMinutes": 66,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0024",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a08"
+  },
+  "name": "Asha Reddy",
+  "email": "23msc025@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MSC025",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 147,
+    "monthlyVisits": 5,
+    "avgDurationMinutes": 63,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0025",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a09"
+  },
+  "name": "Akhil Reddy",
+  "email": "23mba026@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MBA026",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 182,
+    "monthlyVisits": 11,
+    "avgDurationMinutes": 65,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0026",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a0a"
+  },
+  "name": "Asha Joseph",
+  "email": "22mba027@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MBA027",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 121,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 54,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0027",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a0b"
+  },
+  "name": "Akhil Rao",
+  "email": "22bba028@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22BBA028",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 47,
+    "monthlyVisits": 6,
+    "avgDurationMinutes": 73,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0028",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a0c"
+  },
+  "name": "Kiran Das",
+  "email": "22bba029@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22BBA029",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 13,
+    "monthlyVisits": 9,
+    "avgDurationMinutes": 99,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0029",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a0d"
+  },
+  "name": "Rahul Rao",
+  "email": "22bcom030@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22BCOM030",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 161,
+    "monthlyVisits": 1,
+    "avgDurationMinutes": 66,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0030",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a0e"
+  },
+  "name": "Priya Nair",
+  "email": "25ma031@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MA031",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 118,
+    "monthlyVisits": 4,
+    "avgDurationMinutes": 101,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0031",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a0f"
+  },
+  "name": "Kiran Reddy",
+  "email": "25bcom032@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25BCOM032",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 129,
+    "monthlyVisits": 26,
+    "avgDurationMinutes": 89,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0032",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a10"
+  },
+  "name": "Arjun Patil",
+  "email": "22msc033@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MSC033",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 118,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 102,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0033",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a11"
+  },
+  "name": "Ananya Kumar",
+  "email": "24msc034@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MSC034",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 157,
+    "monthlyVisits": 20,
+    "avgDurationMinutes": 58,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0034",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a12"
+  },
+  "name": "Ramesh Joseph",
+  "email": "24bba035@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24BBA035",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 0,
+    "monthlyVisits": 6,
+    "avgDurationMinutes": 70,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0035",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a13"
+  },
+  "name": "Divya Reddy",
+  "email": "23ma036@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MA036",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 130,
+    "monthlyVisits": 29,
+    "avgDurationMinutes": 49,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0036",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a14"
+  },
+  "name": "Asha Shetty",
+  "email": "22bba037@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22BBA037",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 13,
+    "monthlyVisits": 11,
+    "avgDurationMinutes": 57,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0037",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a15"
+  },
+  "name": "Ramesh Kumar",
+  "email": "25msc038@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MSC038",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 194,
+    "monthlyVisits": 0,
+    "avgDurationMinutes": 45,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0038",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a16"
+  },
+  "name": "Vikram Reddy",
+  "email": "23mba039@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MBA039",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 123,
+    "monthlyVisits": 7,
+    "avgDurationMinutes": 69,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0039",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a17"
+  },
+  "name": "Ananya Joseph",
+  "email": "24bba040@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24BBA040",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 167,
+    "monthlyVisits": 12,
+    "avgDurationMinutes": 50,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0040",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a18"
+  },
+  "name": "Arjun Joseph",
+  "email": "24mca041@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MCA041",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 78,
+    "monthlyVisits": 21,
+    "avgDurationMinutes": 61,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0041",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a19"
+  },
+  "name": "Kiran Kumar",
+  "email": "25mba042@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MBA042",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 133,
+    "monthlyVisits": 9,
+    "avgDurationMinutes": 71,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0042",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a1a"
+  },
+  "name": "Megha Patil",
+  "email": "25bba043@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25BBA043",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 131,
+    "monthlyVisits": 19,
+    "avgDurationMinutes": 87,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0043",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a1b"
+  },
+  "name": "Asha Sharma",
+  "email": "25msc044@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MSC044",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 70,
+    "monthlyVisits": 16,
+    "avgDurationMinutes": 68,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0044",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a1c"
+  },
+  "name": "Pooja Sharma",
+  "email": "24bcom045@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24BCOM045",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 153,
+    "monthlyVisits": 21,
+    "avgDurationMinutes": 69,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0045",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a1d"
+  },
+  "name": "Divya Patil",
+  "email": "22mca046@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MCA046",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 2,
+    "monthlyVisits": 14,
+    "avgDurationMinutes": 85,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0046",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a1e"
+  },
+  "name": "Asha Prasad",
+  "email": "23mca047@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MCA047",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 113,
+    "monthlyVisits": 29,
+    "avgDurationMinutes": 66,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0047",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a1f"
+  },
+  "name": "Kiran Prasad",
+  "email": "23mba048@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MBA048",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 118,
+    "monthlyVisits": 18,
+    "avgDurationMinutes": 97,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0048",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a20"
+  },
+  "name": "Ramesh Joseph",
+  "email": "24msc049@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MSC049",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 199,
+    "monthlyVisits": 8,
+    "avgDurationMinutes": 103,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0049",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a21"
+  },
+  "name": "Ramesh Kumar",
+  "email": "25bca050@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25BCA050",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 143,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 47,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0050",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a22"
+  },
+  "name": "Nithin Sharma",
+  "email": "22mba051@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MBA051",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 104,
+    "monthlyVisits": 19,
+    "avgDurationMinutes": 58,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0051",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a23"
+  },
+  "name": "Asha Patil",
+  "email": "23bba052@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BBA052",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 131,
+    "monthlyVisits": 4,
+    "avgDurationMinutes": 76,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0052",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a24"
+  },
+  "name": "Asha Reddy",
+  "email": "22msc053@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MSC053",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 23,
+    "monthlyVisits": 28,
+    "avgDurationMinutes": 61,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0053",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a25"
+  },
+  "name": "Akhil Reddy",
+  "email": "22ma054@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MA054",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 194,
+    "monthlyVisits": 3,
+    "avgDurationMinutes": 62,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0054",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a26"
+  },
+  "name": "Kiran Das",
+  "email": "22msc055@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MSC055",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 91,
+    "monthlyVisits": 13,
+    "avgDurationMinutes": 80,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0055",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a27"
+  },
+  "name": "Ananya Nair",
+  "email": "24msc056@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MSC056",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 173,
+    "monthlyVisits": 15,
+    "avgDurationMinutes": 69,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0056",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a28"
+  },
+  "name": "Arjun Patil",
+  "email": "24mba057@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA057",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 9,
+    "monthlyVisits": 28,
+    "avgDurationMinutes": 87,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0057",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a29"
+  },
+  "name": "Asha Shetty",
+  "email": "23mca058@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MCA058",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 115,
+    "monthlyVisits": 12,
+    "avgDurationMinutes": 71,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0058",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a2a"
+  },
+  "name": "Vikram Reddy",
+  "email": "25bba059@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25BBA059",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 124,
+    "monthlyVisits": 4,
+    "avgDurationMinutes": 100,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0059",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a2b"
+  },
+  "name": "Deepak Sharma",
+  "email": "22mba060@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MBA060",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 57,
+    "monthlyVisits": 28,
+    "avgDurationMinutes": 74,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0060",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a2c"
+  },
+  "name": "Sneha Shetty",
+  "email": "24ma061@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MA061",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 102,
+    "monthlyVisits": 7,
+    "avgDurationMinutes": 84,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0061",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a2d"
+  },
+  "name": "Vikram Patil",
+  "email": "23bba062@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BBA062",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 84,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 81,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0062",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a2e"
+  },
+  "name": "Pooja Rao",
+  "email": "23bcom063@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BCOM063",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 173,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 88,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0063",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a2f"
+  },
+  "name": "Priya Patil",
+  "email": "23ma064@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MA064",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 23,
+    "monthlyVisits": 7,
+    "avgDurationMinutes": 48,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0064",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a30"
+  },
+  "name": "Asha Reddy",
+  "email": "23bca065@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BCA065",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 28,
+    "monthlyVisits": 6,
+    "avgDurationMinutes": 94,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0065",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a31"
+  },
+  "name": "Rahul Shetty",
+  "email": "23bcom066@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23BCOM066",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 195,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 78,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0066",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a32"
+  },
+  "name": "Priya Shetty",
+  "email": "23mca067@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MCA067",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 20,
+    "monthlyVisits": 1,
+    "avgDurationMinutes": 56,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0067",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a33"
+  },
+  "name": "Vikram Nair",
+  "email": "24bcom068@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24BCOM068",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 32,
+    "monthlyVisits": 20,
+    "avgDurationMinutes": 46,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0068",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a34"
+  },
+  "name": "Kiran Joseph",
+  "email": "22bcom069@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22BCOM069",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 194,
+    "monthlyVisits": 12,
+    "avgDurationMinutes": 94,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0069",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a35"
+  },
+  "name": "Kiran Das",
+  "email": "23ma070@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MA070",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 123,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 74,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0070",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a36"
+  },
+  "name": "Pooja Sharma",
+  "email": "24bcom071@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24BCOM071",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 104,
+    "monthlyVisits": 20,
+    "avgDurationMinutes": 95,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0071",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a37"
+  },
+  "name": "Rahul Sharma",
+  "email": "24mca072@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MCA072",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 6,
+    "monthlyVisits": 7,
+    "avgDurationMinutes": 101,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0072",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a38"
+  },
+  "name": "Arjun Reddy",
+  "email": "22mba073@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MBA073",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 89,
+    "monthlyVisits": 25,
+    "avgDurationMinutes": 102,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0073",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a39"
+  },
+  "name": "Kiran Shetty",
+  "email": "23mba074@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "23MBA074",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 132,
+    "monthlyVisits": 4,
+    "avgDurationMinutes": 102,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0074",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a3a"
+  },
+  "name": "Kiran Das",
+  "email": "22msc075@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MSC075",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 42,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 46,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0075",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a3b"
+  },
+  "name": "Megha Das",
+  "email": "25bba076@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25BBA076",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 47,
+    "monthlyVisits": 24,
+    "avgDurationMinutes": 95,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0076",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a3c"
+  },
+  "name": "Priya Nair",
+  "email": "22bba077@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22BBA077",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 91,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 48,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0077",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a3d"
+  },
+  "name": "Divya Nair",
+  "email": "22mba078@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22MBA078",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 169,
+    "monthlyVisits": 19,
+    "avgDurationMinutes": 64,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0078",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a3e"
+  },
+  "name": "Divya Das",
+  "email": "22bba079@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "22BBA079",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 184,
+    "monthlyVisits": 1,
+    "avgDurationMinutes": 65,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0079",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a3f"
+  },
+  "name": "Priya Shetty",
+  "email": "24msc080@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MSC080",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 76,
+    "monthlyVisits": 4,
+    "avgDurationMinutes": 56,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0080",
+    "planName": "1 Year Plan",
+    "registrationFee": 700,
+    "subscriptionFee": 600,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a40"
+  },
+  "name": "Ramesh Reddy",
+  "email": "ramesh.reddy@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0001",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 71,
+    "monthlyVisits": 11,
+    "avgDurationMinutes": 73,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0001",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a41"
+  },
+  "name": "Megha Das",
+  "email": "megha.das@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0002",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 98,
+    "monthlyVisits": 21,
+    "avgDurationMinutes": 90,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0002",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a42"
+  },
+  "name": "Ananya Kumar",
+  "email": "ananya.kumar@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0003",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 117,
+    "monthlyVisits": 19,
+    "avgDurationMinutes": 66,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0003",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a43"
+  },
+  "name": "Divya Sharma",
+  "email": "divya.sharma@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0004",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 184,
+    "monthlyVisits": 19,
+    "avgDurationMinutes": 88,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0004",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a44"
+  },
+  "name": "Sneha Joseph",
+  "email": "sneha.joseph@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0005",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 8,
+    "monthlyVisits": 4,
+    "avgDurationMinutes": 63,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0005",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a45"
+  },
+  "name": "Pooja Rao",
+  "email": "pooja.rao@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0006",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 23,
+    "monthlyVisits": 0,
+    "avgDurationMinutes": 64,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0006",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a46"
+  },
+  "name": "Priya Patil",
+  "email": "priya.patil@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0007",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 77,
+    "monthlyVisits": 28,
+    "avgDurationMinutes": 52,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0007",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a47"
+  },
+  "name": "Kiran Prasad",
+  "email": "kiran.prasad@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0008",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 178,
+    "monthlyVisits": 18,
+    "avgDurationMinutes": 56,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0008",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a48"
+  },
+  "name": "Megha Das",
+  "email": "megha.das@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0009",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 15,
+    "monthlyVisits": 25,
+    "avgDurationMinutes": 68,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0009",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a49"
+  },
+  "name": "Asha Kumar",
+  "email": "asha.kumar@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0010",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 74,
+    "monthlyVisits": 21,
+    "avgDurationMinutes": 86,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0010",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a4a"
+  },
+  "name": "Deepak Rao",
+  "email": "deepak.rao@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0011",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 138,
+    "monthlyVisits": 0,
+    "avgDurationMinutes": 67,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0011",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a4b"
+  },
+  "name": "Ramesh Reddy",
+  "email": "ramesh.reddy@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0012",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 153,
+    "monthlyVisits": 29,
+    "avgDurationMinutes": 60,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0012",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a4c"
+  },
+  "name": "Ramesh Nair",
+  "email": "ramesh.nair@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0013",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 34,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 85,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0013",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a4d"
+  },
+  "name": "Kiran Kumar",
+  "email": "kiran.kumar@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0014",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 64,
+    "monthlyVisits": 27,
+    "avgDurationMinutes": 52,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0014",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a4e"
+  },
+  "name": "Vikram Prasad",
+  "email": "vikram.prasad@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0015",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 191,
+    "monthlyVisits": 7,
+    "avgDurationMinutes": 99,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0015",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a4f"
+  },
+  "name": "Rahul Patil",
+  "email": "rahul.patil@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0016",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 46,
+    "monthlyVisits": 19,
+    "avgDurationMinutes": 104,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0016",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a50"
+  },
+  "name": "Arjun Shetty",
+  "email": "arjun.shetty@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0017",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 197,
+    "monthlyVisits": 2,
+    "avgDurationMinutes": 88,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0017",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a51"
+  },
+  "name": "Divya Prasad",
+  "email": "divya.prasad@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0018",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 3,
+    "monthlyVisits": 0,
+    "avgDurationMinutes": 80,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0018",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a52"
+  },
+  "name": "Nithin Prasad",
+  "email": "nithin.prasad@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0019",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 54,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 58,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0019",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a193914fdbd167314d68a53"
+  },
+  "name": "Ramesh Reddy",
+  "email": "ramesh.reddy@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "EMP0020",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 166,
+    "monthlyVisits": 16,
+    "avgDurationMinutes": 45,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "STAFFSUB0020",
+    "planName": "Staff Plan",
+    "registrationFee": 0,
+    "subscriptionFee": 0,
+    "durationMonths": 12,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.521Z"
+    },
+    "endDate": {
+      "$date": "2027-05-29T06:58:28.521Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.521Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1d502cfdbd167314d68a54"
+  },
+  "name": "Athira",
+  "email": "25mdts12@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "25MDTS12",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 149,
+    "monthlyVisits": 29,
+    "avgDurationMinutes": 95,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB0001",
+    "planName": "2 Year Plan",
+    "registrationFee": 1000,
+    "subscriptionFee": 600,
+    "durationMonths": 24,
+    "startDate": {
+      "$date": "2026-05-29T06:58:28.520Z"
+    },
+    "endDate": {
+      "$date": "2028-05-29T06:58:28.520Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-29T06:58:28.520Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7936e"
+  },
+  "name": "Priya Nair",
+  "email": "stf001@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF001",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 51,
+    "monthlyVisits": 28,
+    "avgDurationMinutes": 102,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1001",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.803Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.803Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.803Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.803Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7936f"
+  },
+  "name": "Akhil Kumar",
+  "email": "24mba102@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA102",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 77,
+    "monthlyVisits": 2,
+    "avgDurationMinutes": 86,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1002",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.808Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.808Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.808Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.808Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79370"
+  },
+  "name": "Ananya Iyer",
+  "email": "24mba103@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA103",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 80,
+    "monthlyVisits": 14,
+    "avgDurationMinutes": 99,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1003",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.810Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.810Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.810Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.810Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79371"
+  },
+  "name": "Riya Shetty",
+  "email": "24mba104@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA104",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 176,
+    "monthlyVisits": 24,
+    "avgDurationMinutes": 104,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1004",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.811Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.811Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.811Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.811Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79372"
+  },
+  "name": "Siddharth Kulkarni",
+  "email": "24mba105@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA105",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 110,
+    "monthlyVisits": 6,
+    "avgDurationMinutes": 51,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1005",
+    "planName": "2 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.813Z"
+    },
+    "endDate": {
+      "$date": "2028-06-03T06:16:43.813Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.813Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.813Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79373"
+  },
+  "name": "Ananya Bhat",
+  "email": "24mba106@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA106",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 77,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 72,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1006",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.815Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.815Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.815Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.815Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79374"
+  },
+  "name": "Arjun Rao",
+  "email": "24mba107@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA107",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 106,
+    "monthlyVisits": 21,
+    "avgDurationMinutes": 62,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1007",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.816Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.816Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.816Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.816Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79375"
+  },
+  "name": "Sanjay Menon",
+  "email": "stf008@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF008",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 172,
+    "monthlyVisits": 2,
+    "avgDurationMinutes": 105,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1008",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.817Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.817Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.817Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.817Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79376"
+  },
+  "name": "Anand Yadav",
+  "email": "stf009@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF009",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 162,
+    "monthlyVisits": 13,
+    "avgDurationMinutes": 95,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1009",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.818Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.818Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.818Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.818Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79377"
+  },
+  "name": "Pooja Rao",
+  "email": "24mba110@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA110",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 140,
+    "monthlyVisits": 17,
+    "avgDurationMinutes": 100,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1010",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.820Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.820Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.820Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.820Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79378"
+  },
+  "name": "Naveen Nair",
+  "email": "24mba111@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA111",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 6,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 50,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1011",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.821Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.821Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.821Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.821Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79379"
+  },
+  "name": "Ajay Pillai",
+  "email": "stf012@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF012",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 114,
+    "monthlyVisits": 26,
+    "avgDurationMinutes": 46,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1012",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.822Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.822Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.822Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.822Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7937a"
+  },
+  "name": "Karthik Menon",
+  "email": "24mba113@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA113",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 173,
+    "monthlyVisits": 24,
+    "avgDurationMinutes": 34,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1013",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.823Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.823Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.823Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.823Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7937b"
+  },
+  "name": "Harsha Pillai",
+  "email": "24mba114@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA114",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 93,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 102,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1014",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.824Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.824Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.824Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.824Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7937c"
+  },
+  "name": "Kavya Das",
+  "email": "24mba115@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA115",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 37,
+    "monthlyVisits": 7,
+    "avgDurationMinutes": 48,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1015",
+    "planName": "2 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.825Z"
+    },
+    "endDate": {
+      "$date": "2028-06-03T06:16:43.825Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.825Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.825Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7937d"
+  },
+  "name": "Siddharth Yadav",
+  "email": "24mba116@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA116",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 122,
+    "monthlyVisits": 2,
+    "avgDurationMinutes": 54,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1016",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.826Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.826Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.826Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7937e"
+  },
+  "name": "Shreya Verma",
+  "email": "24mba117@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA117",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 56,
+    "monthlyVisits": 9,
+    "avgDurationMinutes": 118,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1017",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.826Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.826Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.826Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.826Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7937f"
+  },
+  "name": "Gowtham Patil",
+  "email": "24mba118@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA118",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 94,
+    "monthlyVisits": 2,
+    "avgDurationMinutes": 58,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1018",
+    "planName": "2 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.828Z"
+    },
+    "endDate": {
+      "$date": "2028-06-03T06:16:43.828Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.828Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.828Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79380"
+  },
+  "name": "Raksha Das",
+  "email": "24mba119@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA119",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 2,
+    "monthlyVisits": 29,
+    "avgDurationMinutes": 52,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1019",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.829Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.829Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.829Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.829Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79381"
+  },
+  "name": "Anjali Verma",
+  "email": "stf020@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF020",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 117,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 55,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1020",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.831Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.831Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.831Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.831Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79382"
+  },
+  "name": "Gowtham Nair",
+  "email": "24mba121@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA121",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 165,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 100,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1021",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.832Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.832Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.832Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.832Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79383"
+  },
+  "name": "Swathi Rao",
+  "email": "24mba122@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA122",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 86,
+    "monthlyVisits": 26,
+    "avgDurationMinutes": 115,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1022",
+    "planName": "2 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.833Z"
+    },
+    "endDate": {
+      "$date": "2028-06-03T06:16:43.833Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.833Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.833Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79384"
+  },
+  "name": "Anand Chopra",
+  "email": "24mba123@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA123",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 125,
+    "monthlyVisits": 3,
+    "avgDurationMinutes": 35,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1023",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.834Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.834Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.834Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.834Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79385"
+  },
+  "name": "Divya Menon",
+  "email": "24mba124@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA124",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 102,
+    "monthlyVisits": 15,
+    "avgDurationMinutes": 83,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1024",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.835Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.835Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.835Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.835Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79386"
+  },
+  "name": "Athira Singh",
+  "email": "24mba125@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA125",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 100,
+    "monthlyVisits": 20,
+    "avgDurationMinutes": 37,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1025",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.837Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.837Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.837Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.837Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79387"
+  },
+  "name": "Priya Rao",
+  "email": "stf026@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF026",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 31,
+    "monthlyVisits": 11,
+    "avgDurationMinutes": 50,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1026",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.838Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.838Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.838Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.838Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79388"
+  },
+  "name": "Tarun Shetty",
+  "email": "24mba127@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA127",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 155,
+    "monthlyVisits": 2,
+    "avgDurationMinutes": 97,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1027",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.839Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.839Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.839Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.839Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79389"
+  },
+  "name": "Yash Joshi",
+  "email": "24mba128@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA128",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 87,
+    "monthlyVisits": 24,
+    "avgDurationMinutes": 84,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1028",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.840Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.840Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.840Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.840Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7938a"
+  },
+  "name": "Abhinav Reddy",
+  "email": "stf029@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF029",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 142,
+    "monthlyVisits": 18,
+    "avgDurationMinutes": 64,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1029",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.841Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.841Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.841Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.841Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7938b"
+  },
+  "name": "Yash Iyer",
+  "email": "24mba130@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA130",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 136,
+    "monthlyVisits": 18,
+    "avgDurationMinutes": 59,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1030",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.842Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.842Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.842Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.842Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7938c"
+  },
+  "name": "Pranav Verma",
+  "email": "24mba131@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA131",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 32,
+    "monthlyVisits": 3,
+    "avgDurationMinutes": 80,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1031",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.843Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.843Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.843Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.843Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7938d"
+  },
+  "name": "Aditi Kumar",
+  "email": "24mba132@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA132",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 55,
+    "monthlyVisits": 3,
+    "avgDurationMinutes": 63,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1032",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.844Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.844Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.844Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.844Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7938e"
+  },
+  "name": "Kavya Verma",
+  "email": "24mba133@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA133",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 143,
+    "monthlyVisits": 26,
+    "avgDurationMinutes": 39,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1033",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.845Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.845Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.845Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.845Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7938f"
+  },
+  "name": "Gowtham Joshi",
+  "email": "stf034@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF034",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 139,
+    "monthlyVisits": 24,
+    "avgDurationMinutes": 34,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1034",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.847Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.847Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.847Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.847Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79390"
+  },
+  "name": "Raksha Verma",
+  "email": "stf035@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF035",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 187,
+    "monthlyVisits": 4,
+    "avgDurationMinutes": 115,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1035",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.849Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.849Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.849Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.849Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79391"
+  },
+  "name": "Aditi Bhat",
+  "email": "24mba136@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA136",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 73,
+    "monthlyVisits": 7,
+    "avgDurationMinutes": 78,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1036",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.850Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.850Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.850Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.850Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79392"
+  },
+  "name": "Ananya Singh",
+  "email": "24mba137@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA137",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 115,
+    "monthlyVisits": 19,
+    "avgDurationMinutes": 118,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1037",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.850Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.850Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.851Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.851Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79393"
+  },
+  "name": "Akhil Sharma",
+  "email": "24mba138@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA138",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 109,
+    "monthlyVisits": 18,
+    "avgDurationMinutes": 111,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1038",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.851Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.851Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.851Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.851Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79394"
+  },
+  "name": "Gowtham Chopra",
+  "email": "24mba139@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA139",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 37,
+    "monthlyVisits": 10,
+    "avgDurationMinutes": 70,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1039",
+    "planName": "Student Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.852Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.852Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.852Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.852Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79395"
+  },
+  "name": "Harsha Bhat",
+  "email": "stf040@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF040",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 199,
+    "monthlyVisits": 18,
+    "avgDurationMinutes": 89,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1040",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.853Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.853Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.853Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.853Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79396"
+  },
+  "name": "Suhas Iyer",
+  "email": "24mba141@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA141",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 101,
+    "monthlyVisits": 4,
+    "avgDurationMinutes": 88,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1041",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.854Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.854Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.854Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.854Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79397"
+  },
+  "name": "Sanjay Kumar",
+  "email": "24mba142@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA142",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 97,
+    "monthlyVisits": 29,
+    "avgDurationMinutes": 56,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1042",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.855Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.855Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.855Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.855Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79398"
+  },
+  "name": "Kavya Patil",
+  "email": "24mba143@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA143",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 130,
+    "monthlyVisits": 22,
+    "avgDurationMinutes": 82,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1043",
+    "planName": "1 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.856Z"
+    },
+    "endDate": {
+      "$date": "2027-06-03T06:16:43.856Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.856Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.856Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe79399"
+  },
+  "name": "Rakesh Chopra",
+  "email": "24mba144@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA144",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 59,
+    "monthlyVisits": 2,
+    "avgDurationMinutes": 111,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1044",
+    "planName": "2 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.857Z"
+    },
+    "endDate": {
+      "$date": "2028-06-03T06:16:43.857Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.857Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.857Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7939a"
+  },
+  "name": "Arjun Kumar",
+  "email": "24mba145@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA145",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 120,
+    "monthlyVisits": 23,
+    "avgDurationMinutes": 56,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1045",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.859Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.859Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.859Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.859Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7939b"
+  },
+  "name": "Aditi Patil",
+  "email": "24mba146@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA146",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 128,
+    "monthlyVisits": 5,
+    "avgDurationMinutes": 95,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1046",
+    "planName": "2 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.860Z"
+    },
+    "endDate": {
+      "$date": "2028-06-03T06:16:43.860Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.860Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.860Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7939c"
+  },
+  "name": "Akash Kulkarni",
+  "email": "24mba147@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA147",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 80,
+    "monthlyVisits": 9,
+    "avgDurationMinutes": 56,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1047",
+    "planName": "2 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.864Z"
+    },
+    "endDate": {
+      "$date": "2028-06-03T06:16:43.864Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.864Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.864Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7939d"
+  },
+  "name": "Rohit Singh",
+  "email": "24mba148@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STUDENT",
+  "userId": "24MBA148",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 122,
+    "monthlyVisits": 1,
+    "avgDurationMinutes": 76,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1048",
+    "planName": "3 Year Plan",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.865Z"
+    },
+    "endDate": {
+      "$date": "2029-06-03T06:16:43.865Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.865Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.865Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7939e"
+  },
+  "name": "Vivek Rao",
+  "email": "stf049@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF049",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 134,
+    "monthlyVisits": 21,
+    "avgDurationMinutes": 117,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1049",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.866Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.866Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.866Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.866Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a1fc6cb7a7a88dbabe7939f"
+  },
+  "name": "Pooja Sharma",
+  "email": "stf050@kristujayanti.com",
+  "role": "MEMBER",
+  "memberType": "STAFF",
+  "userId": "STF050",
+  "status": "ACTIVE",
+  "dashboardSnapShot": {
+    "totalVisits": 91,
+    "monthlyVisits": 21,
+    "avgDurationMinutes": 88,
+    "currentlyInside": false,
+    "overdueStatus": false
+  },
+  "activeSubscription": {
+    "subscriptionId": "SUB1050",
+    "planName": "Staff Monthly",
+    "startDate": {
+      "$date": "2026-06-03T06:16:43.867Z"
+    },
+    "endDate": {
+      "$date": "2026-07-03T06:16:43.867Z"
+    },
+    "subscriptionStatus": "ACTIVE"
+  },
+  "createdAt": {
+    "$date": "2026-06-03T06:16:43.867Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-03T06:16:43.867Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a2107a670cdd87a7eb31003"
+  },
+  "name": "System Admin",
+  "email": "25mdts34@kristujayanti.com",
+  "role": "ADMIN",
+  "memberType": "STAFF",
+  "userId": "ADMIN001",
+  "status": "ACTIVE",
+  "createdAt": {
+    "$date": "2026-06-04T05:05:42.672Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T05:05:42.672Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "6a2107c770cdd87a7eb31004"
+  },
+  "name": "Gym Trainer",
+  "email": "25mdts61@kristujayanti.com",
+  "role": "TRAINER",
+  "memberType": "STAFF",
+  "userId": "TRAINER001",
+  "status": "ACTIVE",
+  "createdAt": {
+    "$date": "2026-06-04T05:06:15.203Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T05:06:15.203Z"
+  }
+}]

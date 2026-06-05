@@ -1,0 +1,39 @@
+<div
+  class="w-full
+         h-full
+         rounded-[20px]
+         bg-[#111B3A]
+         border
+         border-[#1B284A]
+         p-5">
+
+  <h2
+    class="text-white
+           text-[20px]
+           font-bold">
+
+    Weekly Attendance
+
+  </h2>
+
+  <p
+    class="text-[#7D8597]
+           text-xs
+           mt-1">
+
+    Last 7 days activity
+
+  </p>
+
+  <div class="mt-4 h-[82%]">
+
+    <canvas
+      baseChart
+      [data]="barChartData"
+      [options]="barChartOptions"
+      [type]="barChartType">
+    </canvas>
+
+  </div>
+
+</div>

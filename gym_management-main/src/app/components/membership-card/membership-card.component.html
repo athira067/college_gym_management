@@ -1,0 +1,161 @@
+<div
+  class="relative
+         w-full
+         h-full
+         rounded-[26px]
+         border border-[#355D09]
+         overflow-hidden
+         bg-[#081321]
+         p-5
+         flex
+         flex-col
+         justify-between"
+>
+
+  <!-- GREEN GLOW -->
+  <div
+    class="absolute
+           inset-0
+           bg-[radial-gradient(circle_at_top_right,_rgba(155,227,28,0.28),_transparent_45%)]">
+  </div>
+
+  <!-- CONTENT -->
+  <div class="relative z-10 h-full flex flex-col justify-between">
+
+    <!-- TOP -->
+    <div>
+
+      <!-- HEADER -->
+      <div class="flex items-center justify-between">
+
+        <!-- BADGE -->
+        <div
+          class="bg-[#A6F114]
+                 text-black
+                 font-extrabold
+                 text-[10px]
+                 px-3
+                 py-1
+                 rounded-full">
+          {{ subscription?.durationMonths / 12 }} YEAR
+        </div>
+
+        <!-- CARD ICON -->
+        <div
+          class="w-[28px]
+                 h-[20px]
+                 rounded-[5px]
+                 border-[3px]
+                 border-[#6EA800]
+                 relative">
+
+          <div
+            class="absolute
+                   top-[4px]
+                   left-0
+                   w-full
+                   h-[3px]
+                   bg-[#6EA800]">
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- TITLE -->
+      <h1
+        class="mt-4
+               text-white
+               text-[30px]
+               leading-[0.92]
+               font-black
+               italic">
+        {{ subscription?.planName }}
+      </h1>
+
+    </div>
+
+    <!-- DETAILS -->
+    <div class="mt-4">
+
+      <!-- VALID -->
+      <div class="flex justify-between items-center">
+
+        <p class="text-[#B3B8C8] text-[13px]">
+          Valid until
+        </p>
+
+        <p class="text-white text-[15px] font-bold">
+          {{ subscription?.endDate | date:'MMM dd, yyyy' }}
+        </p>
+
+      </div>
+
+      <!-- LINE -->
+      <div class="h-[1px] bg-white/10 my-3"></div>
+
+      <!-- STATUS -->
+      <div class="flex justify-between items-center">
+
+        <p class="text-[#B3B8C8] text-[13px]">
+          Status
+        </p>
+
+        <div class="flex items-center gap-2">
+
+          <!-- LIGHTNING -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="w-4 h-4 text-[#A6F114]"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor">
+
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.5"
+              d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+          </svg>
+
+          <span
+            class="text-[#A6F114]
+                   text-[16px]
+                   font-bold">
+            {{ subscription?.subscriptionStatus }}
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- BUTTON -->
+    <button
+      class="mt-4
+             h-[48px]
+             rounded-[16px]
+             border border-white/10
+             bg-[#09111D]
+             px-5
+             flex
+             items-center
+             justify-between
+             text-white
+             text-[14px]
+             font-bold
+             hover:border-[#A6F114]/40
+             transition-all">
+
+      <span>Payment Details</span>
+
+      <span class="text-[#A6F114] text-[24px]">
+        →
+      </span>
+
+    </button>
+
+  </div>
+
+</div>

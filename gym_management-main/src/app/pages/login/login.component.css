@@ -1,0 +1,40 @@
+.login-page {
+  position: relative;
+  min-height: 100vh;
+  background: #020b22;
+}
+
+.bg-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(155, 227, 28, 0.12), transparent 26%),
+              radial-gradient(circle at 80% 10%, rgba(59, 130, 246, 0.10), transparent 22%);
+  pointer-events: none;
+}
+
+.bg-circle {
+  position: absolute;
+  right: -120px;
+  top: 30%;
+  width: 420px;
+  height: 420px;
+  background: radial-gradient(circle, rgba(155, 227, 28, 0.16), transparent 60%);
+  filter: blur(28px);
+  pointer-events: none;
+}
+
+.login-card {
+  backdrop-filter: blur(30px);
+}
+
+.info-card {
+  min-height: 130px;
+}
+
+input::placeholder {
+  color: #5d687a;
+}
+
+button {
+  outline: none;
+}

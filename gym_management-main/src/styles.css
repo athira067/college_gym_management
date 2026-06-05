@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #020817;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}

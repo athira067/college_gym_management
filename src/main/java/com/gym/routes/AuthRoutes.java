@@ -544,6 +544,10 @@ router.get("/trainer/dashboard").handler(ctx -> {
 // USER SUBSCRIPTION API
 // ====================================
 
+System.out.println(
+    "REGISTERING USER SUBSCRIPTION API"
+);
+
 router.get("/user/subscription/:userId").handler(ctx -> {
 
     String userId =
@@ -566,10 +570,33 @@ router.get("/user/subscription/:userId").handler(ctx -> {
 
         result -> {
 
-            if(result.succeeded()) {
+            if (result.succeeded()) {
 
                 JsonObject user =
                     result.result();
+
+                if (user == null) {
+
+                    ctx.response()
+                        .setStatusCode(404)
+                        .end("User not found");
+
+                    return;
+                }
+
+                JsonObject subscription =
+                    user.getJsonObject(
+                        "activeSubscription"
+                    );
+
+                if (subscription == null) {
+
+                    ctx.response()
+                        .setStatusCode(404)
+                        .end("No active subscription found");
+
+                    return;
+                }
 
                 ctx.response()
 
@@ -579,16 +606,15 @@ router.get("/user/subscription/:userId").handler(ctx -> {
                     )
 
                     .end(
-
-                        user.getJsonObject(
-                            "activeSubscription"
-                        ).encode()
-
+                        subscription.encode()
                     );
 
             }
 
             else {
+
+                result.cause()
+                    .printStackTrace();
 
                 ctx.response()
 
@@ -1084,31 +1110,36 @@ if(user != null){
 
                 .end(
 
-                    new JsonObject()
+    new JsonObject()
 
-                        .put(
-                            "message",
-                            "OTP Verified Successfully"
-                        )
+        .put(
+            "message",
+            "OTP Verified Successfully"
+        )
 
-                        .put(
-                            "name",
-                            user.getString("name")
-                        )
+        .put(
+            "name",
+            user.getString("name")
+        )
 
-                        .put(
-                            "email",
-                            user.getString("email")
-                        )
+        .put(
+            "email",
+            user.getString("email")
+        )
 
-                        .put(
-                            "userId",
-                            user.getString("userId")
-                        )
+        .put(
+            "userId",
+            user.getString("userId")
+        )
 
-                        .encode()
+        .put(
+            "role",
+            user.getString("role")
+        )
 
-                );
+        .encode()
+
+);
 
         }
 
