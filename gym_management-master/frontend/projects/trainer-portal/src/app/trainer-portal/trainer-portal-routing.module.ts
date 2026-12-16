@@ -4,7 +4,7 @@ import { TrainerPortalComponent } from './trainer-portal.component';
 import { DashboardComponent } from './dashboard/dashboard.component';
 import { AddSubscriptionComponent } from './add-subscription/add-subscription.component';
 import { ReportsComponent } from './reports/reports.component';
-
+import { CheckInOutComponent } from './check-in-out/check-in-out.component';
 const routes: Routes = [
   {
     path: '',
@@ -13,7 +13,7 @@ const routes: Routes = [
       { path: '', component: DashboardComponent },
       { path: 'add-subscription', component: AddSubscriptionComponent },
       { path: 'reports', component: ReportsComponent },
-      { path: 'check-in-out', redirectTo: '' }
+      { path: 'check-in-out', component: CheckInOutComponent }
     ]
   }
 ];

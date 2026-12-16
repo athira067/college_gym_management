@@ -1,0 +1,8 @@
+com\fitness\admin\App.class
+com\fitness\admin\model\DashboardStats.class
+com\fitness\admin\service\RevenueService.class
+com\fitness\admin\model\RevenueRecord.class
+com\fitness\admin\service\DashboardService.class
+com\fitness\admin\model\ServicePlan.class
+com\fitness\admin\config\DatabaseConfig.class
+com\fitness\admin\service\ServicePlanService.class

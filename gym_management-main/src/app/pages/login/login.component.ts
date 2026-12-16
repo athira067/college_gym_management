@@ -13,7 +13,9 @@ export class LoginComponent {
   otpCode: string = '';
   otpSent: boolean = false;
   errorMessage: string = '';
-
+remainingTime: number = 180; // 3 minutes
+timer: any;
+otpExpired: boolean = false;
   constructor(
     private authService: AuthService,
     private http: HttpClient
@@ -54,7 +56,7 @@ export class LoginComponent {
 
         // SHOW OTP PAGE
         this.otpSent = true;
-
+ this.startOtpTimer(); 
         this.errorMessage = '';
 
       },
@@ -83,7 +85,12 @@ export class LoginComponent {
     this.otpCode = '';
 
     this.errorMessage = '';
+ this.otpExpired = false;
+  this.remainingTime = 180;
 
+  if (this.timer) {
+    clearInterval(this.timer);
+  }
   }
 
   // =========================
@@ -91,7 +98,12 @@ export class LoginComponent {
   // =========================
 
   verifyOtp() {
+if (this.otpExpired) {
 
+  this.errorMessage = 'OTP has expired. Please resend OTP.';
+  return;
+
+}
     this.http.post(
 
       'http://localhost:8080/verify-otp',
@@ -117,20 +129,8 @@ export class LoginComponent {
 
         // STORE USER DATA
 
-        localStorage.setItem(
-          'userName',
-          response.name
-        );
+        // STORE USER DATA
 
-        localStorage.setItem(
-          'userEmail',
-          response.email
-        );
-
-        localStorage.setItem(
-          'userId',
-          response.userId
-        );
 localStorage.setItem(
   'userName',
   response.name
@@ -142,6 +142,11 @@ localStorage.setItem(
 );
 
 localStorage.setItem(
+  'email',
+  response.email
+);
+
+localStorage.setItem(
   'userId',
   response.userId
 );
@@ -149,7 +154,11 @@ localStorage.setItem(
 localStorage.setItem(
   'userRole',
   response.role
+);
 
+localStorage.setItem(
+  'userStatus',
+  response.status
 );
         console.log(
           'Stored Name:',
@@ -166,7 +175,7 @@ localStorage.setItem(
 if (role === 'ADMIN') {
 
   // Admin Portal
-  window.location.href = 'http://localhost:4200';
+  window.location.href = 'http://localhost:4302';
 
 }
 else if (role === 'TRAINER') {
@@ -198,5 +207,51 @@ else {
     });
 
   }
+startOtpTimer() {
 
+  this.remainingTime = 180;
+  this.otpExpired = false;
+
+  if (this.timer) {
+    clearInterval(this.timer);
+  }
+
+  this.timer = setInterval(() => {
+
+    if (this.remainingTime > 0) {
+      this.remainingTime--;
+    } else {
+      this.remainingTime = 0;
+      this.otpExpired = true;
+      clearInterval(this.timer);
+    }
+
+  }, 1000);
+
+}
+
+get formattedTime(): string {
+
+  const minutes = Math.floor(this.remainingTime / 60);
+  const seconds = this.remainingTime % 60;
+
+  return `${minutes.toString().padStart(2, '0')}:${seconds
+    .toString()
+    .padStart(2, '0')}`;
+
+}
+resendOtp() {
+
+  this.otpCode = '';
+  this.errorMessage = '';
+  this.otpExpired = false;
+  this.remainingTime = 180;
+
+  if (this.timer) {
+    clearInterval(this.timer);
+  }
+
+  this.sendOtp();
+
+}
 }

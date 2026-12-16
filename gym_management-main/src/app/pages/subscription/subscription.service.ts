@@ -17,4 +17,30 @@ export class SubscriptionService {
     );
 
   }
+  
+   getPreviousPlans(userId: string) {
+
+    return this.http.get<any[]>(
+      `http://localhost:8080/subscription/history/${userId}`
+    );
+
+  }
+getReviewDetails(data: any) {
+
+  return this.http.post(
+
+    'http://localhost:8080/subscription/review',
+
+    data
+
+  );
+
+}
+getRenewalDetails(userId: string) {
+
+  return this.http.get<any>(
+    `http://localhost:8080/subscription/renewal/${userId}`
+  );
+
+}
 }

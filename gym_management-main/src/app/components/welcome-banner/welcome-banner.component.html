@@ -19,7 +19,12 @@
            tracking-[-2px]
            text-white">
 
-    WELCOME BACK,
+    <ng-container *ngIf="userStatus === 'ACTIVE'; else newOrPendingUser">
+      WELCOME BACK,
+    </ng-container>
+    <ng-template #newOrPendingUser>
+      WELCOME,
+    </ng-template>
 
     <span class="block text-[#9BE31C]">
   {{ userName | uppercase }}.

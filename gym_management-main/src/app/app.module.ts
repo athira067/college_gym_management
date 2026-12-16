@@ -5,7 +5,7 @@ import { HttpClientModule } from '@angular/common/http';
 import { AppRoutingModule } from './app-routing.module';
 import { FormsModule } from '@angular/forms';
 import { AppComponent } from './app.component';
-
+import { CommonModule } from '@angular/common';
 
 import { NgChartsModule } from 'ng2-charts';
 
@@ -25,6 +25,8 @@ import { WeeklyChartComponent } from './components/weekly-chart/weekly-chart.com
 import { MembershipCardComponent } from './components/membership-card/membership-card.component';
 import { SubscriptionComponent } from './pages/subscription/subscription.component';
 import { LoginComponent } from './pages/login/login.component';
+import { AttendanceComponent } from './pages/attendance/attendance.component';
+import { StaffSubscriptionComponent } from './pages/staff-subscription/staff-subscription.component';
 
 @NgModule({
   declarations: [
@@ -36,13 +38,16 @@ import { LoginComponent } from './pages/login/login.component';
     WeeklyChartComponent,
     MembershipCardComponent,
     SubscriptionComponent,
-    LoginComponent
+    LoginComponent,
+    AttendanceComponent,
+    StaffSubscriptionComponent
   ],
 
   imports: [
   BrowserModule,
   AppRoutingModule,
   FormsModule,
+  CommonModule,
   HttpClientModule,
     NgChartsModule,
 

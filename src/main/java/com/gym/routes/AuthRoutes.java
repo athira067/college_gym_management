@@ -14,8 +14,8 @@ import io.vertx.ext.mail.MailClient;
 import io.vertx.ext.mail.MailConfig;
 import io.vertx.ext.mail.MailMessage;
 import io.vertx.ext.mail.StartTLSOptions;
-
-
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Arrays;
 public class AuthRoutes {
 
@@ -322,8 +322,127 @@ router.get("/user/dashboard/:email").handler(ctx -> {
 
             if(result.succeeded()) {
 
+    JsonObject user =
+        result.result();
+
+    if(user == null) {
+
+        ctx.response()
+            .setStatusCode(404)
+            .end("User Not Found");
+
+        return;
+    }
+
+    JsonObject activeSub =
+    user.getJsonObject("activeSubscription");
+
+String userStatus = "PENDING";
+
+    if(activeSub != null){
+
+        String subscriptionStatus =
+            activeSub.getString(
+                "subscriptionStatus"
+            );
+
+        if("ACTIVE".equals(subscriptionStatus)) {
+
+            userStatus = "ACTIVE";
+
+        }
+
+    }
+
+    user.put("status", userStatus);
+
+    mongo.updateCollection(
+
+        "users",
+
+        new JsonObject()
+            .put(
+                "userId",
+                user.getString("userId")
+            ),
+
+        new JsonObject()
+            .put(
+                "$set",
+
+                new JsonObject()
+                    .put(
+                        "status",
+                        userStatus
+                    )
+            ),
+
+        updateResult -> {}
+    );
+
+ 
+ctx.response()
+    .putHeader(
+        "content-type",
+        "application/json"
+    )
+    .end(
+        user.encode()
+    );
+
+}
+
+            else {
+
+                ctx.response()
+
+                    .setStatusCode(500)
+
+                    .end("User Fetch Failed");
+
+            }
+
+        }
+
+    );
+
+});
+// ====================================
+// GET USER BY EMAIL
+// ====================================
+
+router.get("/user/by-email/:email").handler(ctx -> {
+
+    String email =
+        ctx.pathParam("email");
+
+    MongoClient mongo =
+        MongoConfig.getMongoClient();
+
+    mongo.findOne(
+
+        "users",
+
+        new JsonObject()
+            .put("email", email),
+
+        null,
+
+        result -> {
+
+            if(result.succeeded()) {
+
                 JsonObject user =
                     result.result();
+
+                if(user == null) {
+
+                    ctx.response()
+                        .setStatusCode(404)
+                        .end("User Not Found");
+
+                    return;
+                }
 
                 ctx.response()
 
@@ -333,7 +452,26 @@ router.get("/user/dashboard/:email").handler(ctx -> {
                     )
 
                     .end(
-                        user.encode()
+
+                        new JsonObject()
+
+                            .put(
+                                "name",
+                                user.getString("name")
+                            )
+
+                            .put(
+                                "email",
+                                user.getString("email")
+                            )
+
+                            .put(
+                                "memberType",
+                                user.getString("memberType")
+                            )
+
+                            .encode()
+
                     );
 
             }
@@ -344,7 +482,7 @@ router.get("/user/dashboard/:email").handler(ctx -> {
 
                     .setStatusCode(500)
 
-                    .end("User Fetch Failed");
+                    .end("Database Error");
 
             }
 
@@ -416,11 +554,21 @@ router.get("/trainer/dashboard").handler(ctx -> {
             JsonObject attendance =
                 (JsonObject) obj;
 
-            Long createdAt =
-                attendance.getLong(
-                    "createdAt"
-                );
+           Object value =
+    attendance.getValue("createdAt");
 
+Long createdAt = null;
+
+if(value instanceof Long) {
+
+    createdAt = (Long) value;
+
+}
+else {
+
+    continue;
+
+}
             if (
 
                 createdAt != null
@@ -541,6 +689,383 @@ router.get("/trainer/dashboard").handler(ctx -> {
 
 });
 // ====================================
+// ADMIN DASHBOARD API
+// ====================================
+
+router.get("/admin/dashboard").handler(ctx -> {
+
+    MongoClient mongo = MongoConfig.getMongoClient();
+
+    mongo.find("users", new JsonObject(), usersResult -> {
+System.out.println("Reached users callback");
+        if (usersResult.failed()) {
+            ctx.response().setStatusCode(500).end("Failed to fetch users");
+            return;
+        }
+
+        List<JsonObject> users = usersResult.result();
+System.out.println("Users found = " + users.size());
+        int totalMembers = users.size();
+        int activeSubscriptions = 0;
+       
+
+        int students = 0;
+        int staff = 0;
+
+        int monthlyPlans = 0;
+        int annualPlans = 0;
+
+        for (JsonObject user : users) {
+
+            // Member Type
+            String memberType = user.getString("memberType", "");
+
+            if ("STUDENT".equalsIgnoreCase(memberType)) {
+                students++;
+            } else if ("STAFF".equalsIgnoreCase(memberType)) {
+                staff++;
+            }
+
+            // Dashboard Snapshot
+          
+
+            // Active Subscription
+            JsonObject subscription = user.getJsonObject("activeSubscription");
+
+            if (subscription != null &&
+                "ACTIVE".equalsIgnoreCase(subscription.getString("subscriptionStatus"))) {
+
+                activeSubscriptions++;
+
+                int duration =
+                    subscription.getInteger("durationMonths", 1);
+
+                if (duration == 1) {
+                    monthlyPlans++;
+                } else {
+                    annualPlans++;
+                }
+            }
+        }
+final int finalTotalMembers = totalMembers;
+final int finalActiveSubscriptions = activeSubscriptions;
+
+
+final int finalStudents = students;
+final int finalStaff = staff;
+
+final int finalMonthlyPlans = monthlyPlans;
+final int finalAnnualPlans = annualPlans;
+        // Current Month & Year
+        int currentMonth = java.time.LocalDate.now().getMonthValue();
+        int currentYear = java.time.LocalDate.now().getYear();
+
+        // Revenue variable
+        final int[] monthlyRevenue = {0};
+mongo.count(
+    "attendance",
+    new JsonObject().put("status", "CHECKED_IN"),
+    attendanceResult -> {
+
+        if (attendanceResult.failed()) {
+            ctx.response().setStatusCode(500).end("Attendance Fetch Failed");
+            return;
+        }
+
+        long totalCheckIns = attendanceResult.result();
+
+        System.out.println("Current Members Inside = " + totalCheckIns);
+        // ===========================
+        // PAYMENTS COLLECTION
+        // ===========================
+
+System.out.println("Going to query payments...");
+        mongo.find(
+            "payments",
+            new JsonObject().put("paymentStatus", "PAID"),
+            paymentsResult -> {
+System.out.println("Inside payments callback");
+                if (paymentsResult.failed()) {
+                    ctx.response().setStatusCode(500).end("Failed to fetch payments");
+                    return;
+                }
+System.out.println("Payments Found = " + paymentsResult.result().size());
+                for (JsonObject payment : paymentsResult.result()) {
+System.out.println(payment.encodePrettily());
+                    String paidAt = payment.getString("paidAt");
+
+                    if (paidAt == null) {
+                        continue;
+                    }
+
+                    try {
+
+                        java.time.OffsetDateTime date =
+                            java.time.OffsetDateTime.parse(paidAt);
+
+                        if (date.getMonthValue() == currentMonth &&
+                            date.getYear() == currentYear) {
+
+                            monthlyRevenue[0] +=
+                                payment.getInteger("amount", 0);
+                                System.out.println("Payment Amount Added = " + payment.getInteger("amount", 0));
+                        }
+
+                    } catch (Exception e) {
+                        e.printStackTrace();
+                    }
+
+                }
+
+                // ===========================
+                // INSTALLMENTS COLLECTION
+                // ===========================
+
+                mongo.find(
+                    "installments",
+                    new JsonObject().put("installmentStatus", "PAID"),
+                    installmentResult -> {
+
+                        if (installmentResult.failed()) {
+                            ctx.response().setStatusCode(500).end("Failed to fetch installments");
+                            return;
+                        }
+
+                        for (JsonObject installment : installmentResult.result()) {
+
+                            int month =
+                                installment.getInteger("installmentMonth", 0);
+
+                            int year =
+                                installment.getInteger("installmentYear", 0);
+
+                            if (month == currentMonth &&
+                                year == currentYear) {
+
+                                monthlyRevenue[0] +=
+                                    installment.getInteger("amount", 0);
+                                System.out.println("Installment Amount Added = " + installment.getInteger("amount", 0));
+                            }
+                        }
+
+                        JsonObject response = new JsonObject()
+
+                            .put("totalMembers", finalTotalMembers)
+
+                            .put("activeSubscriptions", finalActiveSubscriptions)
+
+                            .put("monthlyRevenue", monthlyRevenue[0])
+
+                            .put("totalCheckIns", totalCheckIns)
+
+                            .put(
+                                "memberTypeDistribution",
+                                new JsonObject()
+                                    .put("students", finalStudents)
+                                    .put("staff", finalStaff)
+                            )
+
+                          .put(
+                                "subscriptionTypes",
+                                new JsonObject()
+                                    .put("monthly", finalMonthlyPlans)
+                                    .put("annual", finalAnnualPlans)
+                            );
+System.out.println("Final Monthly Revenue = " + monthlyRevenue[0]);
+System.out.println(response.encodePrettily());
+                        ctx.response()
+
+                            .putHeader("content-type", "application/json")
+
+                            .end(response.encode());
+
+                    });
+
+            });
+
+    });
+});
+
+});
+// ====================================
+// GET ALL SUBSCRIPTION PLANS
+// ====================================
+
+router.get("/admin/subscription-plans").handler(ctx -> {
+
+    MongoClient mongo = MongoConfig.getMongoClient();
+
+    mongo.find(
+        "subscription_plans",
+        new JsonObject(),
+        result -> {
+
+            if (result.failed()) {
+
+                ctx.response()
+                    .setStatusCode(500)
+                    .end("Failed to fetch subscription plans");
+
+                return;
+            }
+
+            ctx.response()
+                .putHeader("content-type", "application/json")
+                .end(new JsonArray(result.result()).encode());
+
+        });
+
+});
+router.get("/user/weekly-attendance/:userId").handler(ctx -> {
+
+    String userId =
+        ctx.pathParam("userId");
+
+    MongoClient mongo =
+        MongoConfig.getMongoClient();
+
+    mongo.find(
+
+        "attendance",
+
+        new JsonObject()
+            .put("userId", userId),
+
+        result -> {
+
+            if(result.succeeded()) {
+
+                int[] weekly =
+                    {0,0,0,0,0,0,0};
+
+                long sevenDaysAgo =
+
+                    System.currentTimeMillis()
+
+                    - (7L * 24 * 60 * 60 * 1000);
+
+                for(Object obj : result.result()) {
+
+                    JsonObject attendance =
+                        (JsonObject) obj;
+
+                    Object checkInObj =
+    attendance.getValue(
+        "checkInTime"
+    );
+
+Long checkInTime = null;
+
+if(checkInObj instanceof Long) {
+
+    checkInTime =
+        (Long) checkInObj;
+
+}
+else {
+
+    continue;
+
+}
+
+                    if(checkInTime == null) {
+                        continue;
+                    }
+
+                    if(checkInTime < sevenDaysAgo) {
+                        continue;
+                    }
+
+                    java.time.LocalDate date =
+
+                        java.time.Instant
+                            .ofEpochMilli(
+                                checkInTime
+                            )
+                            .atZone(
+                                java.time.ZoneId
+                                    .systemDefault()
+                            )
+                            .toLocalDate();
+
+                    int dayIndex =
+
+                        date.getDayOfWeek()
+                            .getValue() - 1;
+
+                    weekly[dayIndex]++;
+                }
+
+                ctx.response()
+
+                    .putHeader(
+                        "content-type",
+                        "application/json"
+                    )
+
+                    .end(
+
+                        new JsonObject()
+
+                            .put(
+                                "monday",
+                                weekly[0]
+                            )
+
+                            .put(
+                                "tuesday",
+                                weekly[1]
+                            )
+
+                            .put(
+                                "wednesday",
+                                weekly[2]
+                            )
+
+                            .put(
+                                "thursday",
+                                weekly[3]
+                            )
+
+                            .put(
+                                "friday",
+                                weekly[4]
+                            )
+
+                            .put(
+                                "saturday",
+                                weekly[5]
+                            )
+
+                            .put(
+                                "sunday",
+                                weekly[6]
+                            )
+
+                            .encode()
+
+                    );
+
+            }
+
+            else {
+
+                ctx.response()
+
+                    .setStatusCode(500)
+
+                    .end(
+                        "Attendance Fetch Failed"
+                    );
+
+            }
+
+        }
+
+    );
+
+});
+// ====================================
 // USER SUBSCRIPTION API
 // ====================================
 
@@ -631,20 +1156,22 @@ router.get("/user/subscription/:userId").handler(ctx -> {
     );
 
 });
-// ====================================
-// LIVE GYM ACTIVITY API
-// ====================================
 
-router.get("/trainer/activity").handler(ctx -> {
+router.get("/subscription/history/:userId").handler(ctx -> {
+
+    String userId =
+        ctx.pathParam("userId");
 
     MongoClient mongo =
         MongoConfig.getMongoClient();
 
     mongo.find(
 
-        "attendance",
+        "installments",
 
-        new JsonObject(),
+        new JsonObject()
+    .put("userId", userId)
+    .put("subscriptionStatus", "EXPIRED"),
 
         result -> {
 
@@ -658,11 +1185,9 @@ router.get("/trainer/activity").handler(ctx -> {
                     )
 
                     .end(
-
                         new io.vertx.core.json.JsonArray(
                             result.result()
                         ).encode()
-
                     );
 
             }
@@ -673,7 +1198,7 @@ router.get("/trainer/activity").handler(ctx -> {
 
                     .setStatusCode(500)
 
-                    .end("Activity Fetch Failed");
+                    .end("History Fetch Failed");
 
             }
 
@@ -682,8 +1207,40 @@ router.get("/trainer/activity").handler(ctx -> {
     );
 
 });
-router.post("/trainer/checkin").handler(ctx -> {
+// ====================================
+// LIVE GYM ACTIVITY API
+// ====================================
 
+router.get("/trainer/activity").handler(ctx -> {
+
+    MongoClient mongo = MongoConfig.getMongoClient();
+
+    String today = java.time.LocalDate.now().toString();
+
+    mongo.find(
+        "attendance",
+        new JsonObject()
+            .put("attendanceDate", today),
+
+        result -> {
+
+            if (result.succeeded()) {
+
+                ctx.response()
+                    .putHeader("content-type", "application/json")
+                    .end(new JsonArray(result.result()).encode());
+
+            } else {
+
+                ctx.response()
+                    .setStatusCode(500)
+                    .end("Activity Fetch Failed");
+            }
+        });
+});
+System.out.println("CHECKIN API REGISTERED");
+router.post("/trainer/checkin").handler(ctx -> {
+System.out.println("CHECKIN API HIT");
     JsonObject body =
         ctx.body().asJsonObject();
 
@@ -719,9 +1276,128 @@ router.post("/trainer/checkin").handler(ctx -> {
 
             JsonObject user =
                 userResult.result();
+                System.out.println(
+    "STATUS = " +
+    user.getString("status")
+);
+                if (
+
+    !"ACTIVE".equals(
+        user.getString("status")
+    )
+
+) {
+
+    ctx.response()
+
+        .setStatusCode(400)
+
+        .end(
+            "User does not have an active membership"
+        );
+
+    return;
+
+}
+                long startOfDay =
+
+    java.time.LocalDate.now()
+
+        .atStartOfDay(
+            java.time.ZoneId.systemDefault()
+        )
+
+        .toInstant()
+
+        .toEpochMilli();
+
+long endOfDay =
+
+    java.time.LocalDate.now()
+
+        .plusDays(1)
+
+        .atStartOfDay(
+            java.time.ZoneId.systemDefault()
+        )
+
+        .toInstant()
+
+        .toEpochMilli();
+
+mongo.find(
+
+    "attendance",
+
+    new JsonObject()
+        .put("userId", userId),
+
+    attendanceResult -> {
+
+        if(attendanceResult.succeeded()) {
+
+            boolean alreadyVisitedToday =
+                false;
+
+            for(Object obj :
+                attendanceResult.result()) {
+
+                JsonObject attendance =
+                    (JsonObject) obj;
+
+                Object checkInObj =
+    attendance.getValue(
+        "checkInTime"
+    );
+
+if(!(checkInObj instanceof Long)) {
+
+    continue;
+
+}
+
+Long checkInTime =
+    (Long) checkInObj;
+
+                if(checkInTime != null
+
+                    &&
+
+                    checkInTime >= startOfDay
+
+                    &&
+
+                    checkInTime < endOfDay) {
+
+                    alreadyVisitedToday =
+                        true;
+
+                    break;
+                }
+
+            }
+
+            if(alreadyVisitedToday) {
+
+                ctx.response()
+
+                    .setStatusCode(400)
+
+                    .end(
+                        "User already attended today"
+                    );
+
+                return;
+            }
+
+            // INSERT ATTENDANCE HERE
 
             JsonObject attendance =
                 new JsonObject()
+                .put(
+    "attendanceDate",
+    java.time.LocalDate.now().toString()
+)
 
                     .put(
                         "userId",
@@ -774,29 +1450,29 @@ router.post("/trainer/checkin").handler(ctx -> {
 
             mongo.insert(
 
-                "attendance",
+    "attendance",
 
-                attendance,
+    attendance,
 
-                insertResult -> {
+    insertResult -> {
 
-                    ctx.response()
+        ctx.response()
 
-                        .putHeader(
-                            "content-type",
-                            "application/json"
-                        )
+            .putHeader(
+                "content-type",
+                "application/json"
+            )
 
-                        .end(
+            .end(
 
-                            new JsonObject()
+                new JsonObject()
 
-                                .put(
-                                    "message",
-                                    "Checked In"
-                                )
+                    .put(
+                        "message",
+                        "Checked In"
+                    )
 
-                                .encode()
+                    .encode()
 
                         );
 
@@ -804,11 +1480,19 @@ router.post("/trainer/checkin").handler(ctx -> {
 
             );
 
-        }
+        } // if(attendanceResult.succeeded())
 
-    );
+    } // attendanceResult ->
 
-});
+); // mongo.find()
+
+        } // userResult ->
+
+    ); // mongo.findOne()
+
+}); // router
+
+
 router.post("/trainer/checkout").handler(ctx -> {
 
     JsonObject body =
@@ -852,8 +1536,36 @@ router.post("/trainer/checkout").handler(ctx -> {
             JsonObject record =
                 result.result().get(0);
 
-            long checkInTime =
-                record.getLong("checkInTime");
+            Object checkInObj =
+    record.getValue("checkInTime");
+
+long checkInTime;
+
+if(checkInObj instanceof Long) {
+
+    checkInTime =
+        (Long) checkInObj;
+
+}
+else if(checkInObj instanceof String) {
+
+    checkInTime =
+        Long.parseLong(
+            (String) checkInObj
+        );
+
+}
+else {
+
+    ctx.response()
+
+        .setStatusCode(500)
+
+        .end("Invalid CheckIn Time");
+
+    return;
+
+}
 
             long checkOutTime =
                 System.currentTimeMillis();
@@ -938,6 +1650,35 @@ router.get("/trainer/reports").handler(ctx -> {
 
             if(result.succeeded()) {
 
+                JsonArray users =
+                    new JsonArray();
+
+                for(JsonObject user : result.result()) {
+
+                    JsonObject activeSubscription =
+                        user.getJsonObject(
+                            "activeSubscription"
+                        );
+
+                    String paymentStatus =
+                        "Pending";
+
+                    if(activeSubscription != null) {
+
+                        paymentStatus =
+                            "Paid";
+
+                    }
+
+                    user.put(
+                        "paymentStatus",
+                        paymentStatus
+                    );
+
+                    users.add(user);
+
+                }
+
                 ctx.response()
 
                     .putHeader(
@@ -946,11 +1687,19 @@ router.get("/trainer/reports").handler(ctx -> {
                     )
 
                     .end(
+                        users.encode()
+                    );
 
-                        new JsonArray(
-                            result.result()
-                        ).encode()
+            }
 
+            else {
+
+                ctx.response()
+
+                    .setStatusCode(500)
+
+                    .end(
+                        "Database Error"
                     );
 
             }
@@ -1092,6 +1841,76 @@ mongo.findOne(
 
             JsonObject user =
                 userResult.result();
+                JsonObject subscription =
+
+    user.getJsonObject(
+        "activeSubscription"
+    );
+
+if(subscription == null) {
+
+    user.put(
+        "status",
+        "PENDING"
+    );
+
+}
+else {
+
+    String subscriptionStatus =
+
+        subscription.getString(
+            "subscriptionStatus"
+        );
+
+    if(
+
+        "ACTIVE".equals(
+            subscriptionStatus
+        )
+
+    ) {
+
+        user.put(
+            "status",
+            "ACTIVE"
+        );
+
+    }
+    else {
+
+        user.put(
+            "status",
+            "PENDING"
+        );
+
+    }
+
+}
+mongo.updateCollection(
+
+    "users",
+
+    new JsonObject()
+        .put(
+            "userId",
+            user.getString("userId")
+        ),
+
+    new JsonObject()
+        .put(
+            "$set",
+
+            new JsonObject()
+                .put(
+                    "status",
+                    user.getString("status")
+                )
+        ),
+
+    updateResult -> {}
+
+);
                 System.out.println("USER OBJECT = ");
 System.out.println(user);
 
@@ -1132,10 +1951,15 @@ if(user != null){
             user.getString("userId")
         )
 
-        .put(
-            "role",
-            user.getString("role")
-        )
+       .put(
+    "role",
+    user.getString("role")
+)
+
+.put(
+    "status",
+    user.getString("status")
+)
 
         .encode()
 
@@ -1200,6 +2024,8 @@ if(user != null){
     }
 
 );
+
+
             }
 
             catch (Exception e) {

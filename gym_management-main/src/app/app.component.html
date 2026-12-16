@@ -3,4 +3,5 @@
 <div *ngIf="authService.isLoggedIn">
   <app-member-dashboard *ngIf="navService.currentTab === 'dashboard'"></app-member-dashboard>
   <app-subscription *ngIf="navService.currentTab === 'subscription'"></app-subscription>
+  <app-attendance *ngIf="navService.currentTab === 'attendance'"></app-attendance>
 </div>

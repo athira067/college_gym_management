@@ -1,0 +1,27 @@
+
+# Java build files
+**/target/
+*.class
+
+# Node dependencies
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and crash reports
+*.log
+hs_err_pid*
+replay_pid*
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db

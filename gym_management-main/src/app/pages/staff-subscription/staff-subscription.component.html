@@ -1,0 +1,45 @@
+<div
+  (click)="selectPlan()"
+
+  [style.border-color]="selectedPlan ? '#9BE31C' : '#1A263E'"
+
+  [style.box-shadow]="selectedPlan
+    ? '0 0 35px rgba(155,227,28,0.6)'
+    : 'none'"
+
+  class="relative
+         bg-[#081321]
+         border-2
+         rounded-[20px]
+         p-6
+         cursor-pointer
+         transition-all
+         duration-300">
+
+  <h2 class="text-white text-[23px] font-black italic tracking-wide mb-6">
+    Monthly Plan
+  </h2>
+
+  <div class="flex flex-col gap-4">
+
+    <div class="flex items-start gap-3">
+      <p class="text-[#9CA3AF] text-[12px]">
+        ✔ For Staff / Faculty
+      </p>
+    </div>
+
+    <div class="flex items-start gap-3">
+      <p class="text-[#9CA3AF] text-[12px]">
+        ✔ Monthly subscription
+      </p>
+    </div>
+
+    <div class="flex items-start gap-3">
+      <p class="text-[#9CA3AF] text-[12px]">
+        ✔ No yearly registration required
+      </p>
+    </div>
+
+  </div>
+
+</div>

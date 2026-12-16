@@ -70,10 +70,10 @@ private mockActivities: GymActivity[] = [
 
 }
 
-  getActivities(): Observable<any[]> {
+ getActivities(): Observable<any[]> {
 
   return this.http.get<any[]>(
-    'http://localhost:8080/trainer/activity'
+    'http://localhost:8080/attendance/today'
   );
 
 }
@@ -102,6 +102,13 @@ private mockActivities: GymActivity[] = [
       userId: userId
     }
 
+  );
+
+}
+getUserByEmail(email: string): Observable<any> {
+
+  return this.http.get<any>(
+    `http://localhost:8080/user/by-email/${email}`
   );
 
 }

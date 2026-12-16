@@ -142,23 +142,13 @@
 
       <!-- State testing toggles in development/demo mode -->
       <div class="flex gap-2 print:hidden">
-        <button 
-          (click)="triggerErrorState()"
-          class="px-2.5 py-1 text-[10px] bg-red-500/10 border border-gymAccent-red/20 text-gymAccent-red rounded hover:bg-red-500/20 font-bold transition-all"
-        >
-          Mock Error
-        </button>
-        <button 
-          (click)="isLoading = !isLoading"
-          class="px-2.5 py-1 text-[10px] bg-blue-500/10 border border-gymAccent-blue/20 text-gymAccent-blue rounded hover:bg-blue-500/20 font-bold transition-all"
-        >
-          Toggle Loading
-        </button>
+        
+       
         <button 
           (click)="loadData()"
           class="px-2.5 py-1 text-[10px] bg-gymAccent-greenMuted/20 border border-gymAccent-green/10 text-gymAccent-green rounded hover:bg-gymAccent-greenMuted/40 font-bold transition-all"
         >
-          Reload Mock
+          Reload 
         </button>
       </div>
     </div>
@@ -358,16 +348,18 @@
             <td class="py-4 px-4">
               <div class="flex items-center justify-between">
                 <div>
-                  <span 
-                    [ngClass]="{
-                      'bg-gymAccent-greenMuted/20 text-gymAccent-green border border-gymAccent-green/10': item.paymentStatus === 'Paid',
-                      'bg-yellow-500/10 text-yellow-500 border border-yellow-500/20': item.paymentStatus === 'Pending',
-                      'bg-red-500/10 text-gymAccent-red border border-gymAccent-red/20': item.paymentStatus === 'Expired'
-                    }"
-                    class="px-2.5 py-0.5 text-[10px] font-extrabold rounded-full inline-block border"
-                  >
-                    {{ item.paymentStatus }}
-                  </span>
+                <span
+  [ngClass]="{
+    'bg-gymAccent-greenMuted/20 text-gymAccent-green border border-gymAccent-green/10':
+      item.paymentStatus === 'Paid',
+
+    'bg-red-500/10 text-gymAccent-red border border-gymAccent-red/20':
+      item.paymentStatus === 'Pending' || item.paymentStatus === 'Expired'
+  }"
+  class="px-2.5 py-0.5 text-[10px] font-extrabold rounded-full inline-block border"
+>
+  {{ item.paymentStatus }}
+</span>
                   <div class="text-sm font-extrabold text-white mt-1">₹{{ item.amountPaid }}</div>
                 </div>
 

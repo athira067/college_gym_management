@@ -1,0 +1,244 @@
+<div class="min-h-screen bg-darkBg text-white p-8">
+  <!-- Header Section -->
+  <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-8">
+    <div>
+      <h1 class="text-3xl font-bold tracking-tight">
+        Manage <span class="text-limeGreen">Services.</span>
+      </h1>
+      <p class="text-slate-400 text-sm mt-1">
+        Create and edit subscription plans and add-ons.
+      </p>
+    </div>
+    
+    <!-- New Service Button -->
+    <button 
+      (click)="openNewServiceModal()"
+      class="bg-limeGreen hover:bg-limeHover text-black px-6 py-2.5 rounded-full font-semibold text-sm tracking-wide shadow-lg hover:shadow-limeGreen/10 transition-all self-start md:self-auto flex items-center gap-1.5">
+      <svg class="w-5 h-5 stroke-current" fill="none" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"></path>
+      </svg>
+      New Service
+    </button>
+  </div>
+
+  <!-- Services Table Container -->
+  <div class="bg-darkCard rounded-xl border border-slate-800/40 shadow-xl overflow-hidden">
+    <div class="overflow-x-auto">
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="border-b border-slate-800/60 bg-slate-900/20">
+            <th class="py-4 px-6 text-slate-400 text-xs font-semibold uppercase tracking-wider">Service Name</th>
+            <th class="py-4 px-6 text-slate-400 text-xs font-semibold uppercase tracking-wider">
+  Category
+</th>
+
+<th class="py-4 px-6 text-slate-400 text-xs font-semibold uppercase tracking-wider">
+  Registration Fee
+</th>
+
+<th class="py-4 px-6 text-slate-400 text-xs font-semibold uppercase tracking-wider">
+  Student Monthly Fee
+</th>
+
+<th class="py-4 px-6 text-slate-400 text-xs font-semibold uppercase tracking-wider">
+  Staff Monthly Fee
+</th>
+            <th class="py-4 px-6 text-slate-400 text-xs font-semibold uppercase tracking-wider">Status</th>
+            <th class="py-4 px-6 text-slate-400 text-xs font-semibold uppercase tracking-wider text-right">Actions</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-800/40">
+          <tr *ngIf="services.length === 0" class="hover:bg-slate-900/10">
+            <td colspan="6" class="py-8 px-6 text-center text-slate-500 text-sm">
+              No services found. Click "New Service" to add one.
+            </td>
+          </tr>
+          <tr *ngFor="let s of services" class="hover:bg-slate-900/20 transition-colors">
+            <!-- Service Name -->
+            <td class="py-4 px-6 text-sm font-medium text-white">{{ s.serviceName }}</td>
+            
+            <!-- Category -->
+            <td class="py-4 px-6">
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-cyan-950/40 text-cyan-400 border border-cyan-800/30">
+                {{ s.category }}
+              </span>
+            </td>
+            
+            <!-- Student Price -->
+           <!-- Registration Fee -->
+<td class="py-4 px-6 text-sm text-slate-300 font-medium">
+  ₹{{ s.registrationFee | number }}
+</td>
+
+<!-- Student Monthly Fee -->
+<td class="py-4 px-6 text-sm text-slate-300 font-medium">
+  ₹{{ s.studentPrice | number }}
+</td>
+
+<!-- Staff Monthly Fee -->
+<td class="py-4 px-6 text-sm text-slate-300 font-medium">
+  ₹{{ s.staffPrice | number }}
+</td>
+            
+            <!-- Status -->
+            <td class="py-4 px-6">
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-950/40 text-emerald-400 border border-emerald-800/30">
+                {{ s.status }}
+              </span>
+            </td>
+            
+            <!-- Actions -->
+            <td class="py-4 px-6 text-sm text-right">
+              <div class="flex items-center justify-end gap-3.5">
+                <!-- Edit Action -->
+                <button 
+                  (click)="openEditServiceModal(s)"
+                  class="text-slate-400 hover:text-white transition-colors" 
+                  title="Edit Plan">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125"></path>
+                  </svg>
+                </button>
+                
+                <!-- Delete Action -->
+                <button 
+                  (click)="deleteService(s.id)"
+                  class="text-slate-400 hover:text-red-400 transition-colors" 
+                  title="Delete Plan">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path>
+                  </svg>
+                </button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Modal Dialog Backdrop (Create New Service / Edit Service) -->
+  <div 
+    *ngIf="showModal" 
+    class="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-xs p-4 transition-opacity duration-300">
+    
+    <!-- Modal Container -->
+    <div class="bg-[#121829] border border-slate-800 rounded-2xl w-full max-w-md shadow-2xl relative overflow-hidden">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-5 border-b border-slate-800/60">
+        <h3 class="text-white font-bold text-lg tracking-wide">
+          {{ editingId ? 'Edit Service' : 'Create New Service' }}
+        </h3>
+        <button 
+          (click)="closeModal()" 
+          class="text-slate-400 hover:text-white transition-colors">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Form -->
+      <div class="p-6 space-y-4">
+        <!-- Service Name -->
+        <div>
+          <label class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-2">Service Name</label>
+          <input 
+            type="text" 
+            [(ngModel)]="serviceName"
+            placeholder="e.g. Weight Gain" 
+            class="w-full bg-[#1b233a] border border-slate-800 rounded-lg py-2.5 px-4 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-slate-700 transition-colors">
+        </div>
+
+        <!-- Category -->
+        <div>
+          <label class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-2">Category</label>
+          <div class="relative">
+            <select 
+              [(ngModel)]="category"
+              class="w-full appearance-none bg-[#1b233a] border border-slate-800 rounded-lg py-2.5 px-4 text-white text-sm focus:outline-none focus:border-slate-700 transition-colors pr-10">
+              <option value="Membership">Membership</option>
+              <option value="Add-On">Add-On</option>
+            </select>
+            <div class="absolute inset-y-0 right-0 flex items-center px-4 pointer-events-none text-slate-500">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Student Pricing Row -->
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-2">Member Type</label>
+            <div class="relative">
+              <select 
+                class="w-full appearance-none bg-[#1b233a] border border-slate-800 rounded-lg py-2.5 px-4 text-slate-400 text-sm focus:outline-none cursor-not-allowed pr-10" 
+                disabled>
+                <option value="Student">Student</option>
+              </select>
+              <div class="absolute inset-y-0 right-0 flex items-center px-4 pointer-events-none text-slate-600">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div>
+            <label class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-2">Amount (₹)</label>
+            <input 
+              type="number" 
+              [(ngModel)]="studentPrice"
+              placeholder="Enter Amount" 
+              class="w-full bg-[#1b233a] border border-slate-800 rounded-lg py-2.5 px-4 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-slate-700 transition-colors">
+          </div>
+        </div>
+
+        <!-- Staff Pricing Row -->
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-2">Member Type</label>
+            <div class="relative">
+              <select 
+                class="w-full appearance-none bg-[#1b233a] border border-slate-800 rounded-lg py-2.5 px-4 text-slate-400 text-sm focus:outline-none cursor-not-allowed pr-10" 
+                disabled>
+                <option value="Staff">Staff</option>
+              </select>
+              <div class="absolute inset-y-0 right-0 flex items-center px-4 pointer-events-none text-slate-600">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div>
+            <label class="block text-slate-400 text-xs font-semibold uppercase tracking-wider mb-2">Amount (₹)</label>
+            <input 
+              type="number" 
+              [(ngModel)]="staffPrice"
+              placeholder="Enter Amount" 
+              class="w-full bg-[#1b233a] border border-slate-800 rounded-lg py-2.5 px-4 text-white text-sm placeholder-slate-500 focus:outline-none focus:border-slate-700 transition-colors">
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="flex items-center justify-end gap-6 px-6 py-5 bg-[#0e1322] border-t border-slate-800/40">
+        <!-- Cancel Action -->
+        <button 
+          (click)="closeModal()" 
+          class="text-slate-400 hover:text-white transition-colors text-sm font-semibold tracking-wide">
+          Cancel
+        </button>
+        
+        <!-- Action Button (Create / Update) -->
+        <button 
+          (click)="saveService()"
+          class="bg-limeGreen hover:bg-limeHover text-black px-6 py-2.5 rounded-full font-semibold text-sm tracking-wide shadow-lg hover:shadow-limeGreen/10 transition-all">
+          {{ editingId ? 'Update Service' : 'Create Service' }}
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

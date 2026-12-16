@@ -131,17 +131,18 @@
 
       <!-- ATTENDANCE -->
       <button
-        class="w-full
-               h-[42px]
-               rounded-xl
-               hover:bg-[#101C33]
-               flex
-               items-center
-               gap-3
-               px-4
-               text-[#D1D5DB]
-               transition-all
-               text-sm">
+  (click)="selectTab('attendance')"
+  [ngClass]="navService.currentTab === 'attendance'
+    ? 'bg-[#192B0B] text-[#9BE31C] font-medium'
+    : 'text-[#D1D5DB] hover:bg-[#101C33] transition-all'"
+  class="w-full
+         h-[42px]
+         rounded-xl
+         flex
+         items-center
+         gap-3
+         px-4
+         text-sm">
 
         <!-- ICON -->
         <svg
@@ -150,7 +151,7 @@
           height="20"
           viewBox="0 0 24 24"
           fill="none"
-          stroke="#D1D5DB"
+          [attr.stroke]="navService.currentTab === 'attendance' ? '#9BE31C' : '#D1D5DB'"
           stroke-width="2"
           stroke-linecap="round"
           stroke-linejoin="round"

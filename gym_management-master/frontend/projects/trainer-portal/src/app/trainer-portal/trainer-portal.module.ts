@@ -8,13 +8,15 @@ import { TrainerPortalComponent } from './trainer-portal.component';
 import { DashboardComponent } from './dashboard/dashboard.component';
 import { AddSubscriptionComponent } from './add-subscription/add-subscription.component';
 import { ReportsComponent } from './reports/reports.component';
+import { CheckInOutComponent } from './check-in-out/check-in-out.component';
 
 @NgModule({
   declarations: [
     TrainerPortalComponent,
     DashboardComponent,
     AddSubscriptionComponent,
-    ReportsComponent
+    ReportsComponent,
+    CheckInOutComponent
   ],
   imports: [
     CommonModule,

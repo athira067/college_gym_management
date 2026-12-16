@@ -1,0 +1,185 @@
+<div class="min-h-screen bg-darkBg text-white p-8" *ngIf="!loading">
+  <!-- Title Section -->
+  <div class="mb-8">
+    <h1 class="text-3xl font-bold tracking-tight">
+      Admin <span class="text-limeGreen">Dashboard.</span>
+    </h1>
+    <p class="text-slate-400 text-sm mt-1">
+      Overview of gym performance and member statistics.
+    </p>
+  </div>
+
+  <!-- Stats Grid -->
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
+    <!-- Card 1: Total Members -->
+    <div class="bg-darkCard rounded-xl p-6 border border-slate-800/40 shadow-lg flex flex-col justify-between">
+      <div class="flex justify-between items-center mb-4">
+        <span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">Total Members</span>
+        <div class="w-8 h-8 rounded-lg bg-slate-800/50 flex items-center justify-center text-blue-400">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="text-3xl font-bold text-white">{{ stats.totalMembers | number }}</div>
+    </div>
+
+    <!-- Card 2: Active Subscriptions -->
+    <div class="bg-darkCard rounded-xl p-6 border border-slate-800/40 shadow-lg flex flex-col justify-between">
+      <div class="flex justify-between items-center mb-4">
+        <span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">Active Subscriptions</span>
+        <div class="w-8 h-8 rounded-lg bg-slate-800/50 flex items-center justify-center text-limeGreen">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="text-3xl font-bold text-white">{{ stats.activeSubscriptions | number }}</div>
+    </div>
+
+    <!-- Card 3: Monthly Revenue (Clickable) -->
+    <div 
+      (click)="navigateToRevenue()"
+      class="bg-darkCard rounded-xl p-6 border border-slate-800/40 shadow-lg flex flex-col justify-between cursor-pointer hover:bg-slate-800/30 transition-all hover:scale-[1.02] duration-200">
+      <div class="flex justify-between items-center mb-4">
+        <span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">Monthly Revenue</span>
+        <div class="w-8 h-8 rounded-lg bg-slate-800/50 flex items-center justify-center text-limeGreen font-bold text-lg">
+          ₹
+        </div>
+      </div>
+      <div class="text-3xl font-bold text-white">₹{{ stats.monthlyRevenue | number }}</div>
+    </div>
+
+    <!-- Card 4: Total Check-ins -->
+    <div class="bg-darkCard rounded-xl p-6 border border-slate-800/40 shadow-lg flex flex-col justify-between">
+      <div class="flex justify-between items-center mb-4">
+        <span class="text-slate-400 text-xs font-semibold uppercase tracking-wider">Total Check-ins</span>
+        <div class="w-8 h-8 rounded-lg bg-slate-800/50 flex items-center justify-center text-purple-400">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+          </svg>
+        </div>
+      </div>
+      <div class="text-3xl font-bold text-white">{{ stats.totalCheckIns | number }}</div>
+    </div>
+  </div>
+
+  <!-- Charts Section -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <!-- Chart 1: Member Type Distribution (Donut) -->
+    <div class="bg-darkCard rounded-xl p-6 border border-slate-800/40 shadow-lg flex flex-col">
+      <h3 class="text-white font-semibold mb-6 text-sm tracking-wide">Member Type Distribution</h3>
+      
+      <div class="flex-1 flex flex-col items-center justify-center my-4">
+        <div class="relative">
+          <svg class="w-48 h-48 transform -rotate-90" viewBox="0 0 36 36">
+            <!-- Background circle -->
+            <circle cx="18" cy="18" r="15.915" fill="none" stroke="#161F38" stroke-width="4.5"></circle>
+            
+            <!-- Staff segment (30%) - starting at 0%, blue-gray color #5b73a7 -->
+            <circle 
+              cx="18" 
+              cy="18" 
+              r="15.915" 
+              fill="none" 
+              stroke="#5b73a7" 
+              stroke-width="4.5"
+              [attr.stroke-dasharray]="staffPercentage + ' ' + (100 - staffPercentage)"
+              stroke-dashoffset="0">
+            </circle>
+            
+            <!-- Students segment (70%) - starting at 30% (dashoffset = -30), lime green #A3E635 -->
+            <circle 
+              cx="18" 
+              cy="18" 
+              r="15.915" 
+              fill="none" 
+              stroke="#A3E635" 
+              stroke-width="4.5"
+              [attr.stroke-dasharray]="studentPercentage + ' ' + (100 - studentPercentage)"
+              [attr.stroke-dashoffset]="-staffPercentage"></circle>
+          
+          </svg>
+          <!-- Center text/percentage can be omitted or styled, Image 1 doesn't show text inside, just donut -->
+        </div>
+
+        <!-- Legend -->
+        <div class="flex items-center justify-center gap-6 mt-8 text-xs text-slate-400">
+          <div class="flex items-center gap-2">
+            <span class="w-3 h-3 rounded-full bg-limeGreen"></span>
+            <span>Students ({{stats.memberTypeDistribution.students}})</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="w-3 h-3 rounded-full bg-[#5b73a7]"></span>
+            <span>Staff ({{stats.memberTypeDistribution.staff}})</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chart 2: Subscription Types (Bar) -->
+    <div class="bg-darkCard rounded-xl p-6 border border-slate-800/40 shadow-lg flex flex-col">
+      <h3 class="text-white font-semibold mb-6 text-sm tracking-wide">Subscription Types</h3>
+      
+    <div class="flex-1 relative h-72 px-12">
+        <!-- Grid lines in the background -->
+        <div class="absolute inset-0 flex flex-col justify-between text-[10px] text-slate-500 pointer-events-none pb-8 pt-2">
+          <div class="border-b border-slate-800/60 w-full flex justify-between">
+            <span>600</span><span class="w-full ml-2"></span>
+          </div>
+          <div class="border-b border-slate-800/60 w-full flex justify-between">
+            <span>450</span><span class="w-full ml-2"></span>
+          </div>
+          <div class="border-b border-slate-800/60 w-full flex justify-between">
+            <span>300</span><span class="w-full ml-2"></span>
+          </div>
+          <div class="border-b border-slate-800/60 w-full flex justify-between">
+            <span>150</span><span class="w-full ml-2"></span>
+          </div>
+          <div class="w-full flex justify-between">
+            <span>0</span><span class="w-full ml-2"></span>
+          </div>
+        </div>
+
+        <!-- Bars -->
+        <div class="relative z-10 w-full flex justify-around items-end h-full">
+      <!-- Monthly Bar -->
+<div class="flex flex-col items-center justify-end w-16 h-full">
+
+  <div
+      class="w-10 bg-limeGreen rounded-md transition-all duration-500"
+      [style.height.%]="monthlyBarHeight">
+  </div>
+
+  <span class="text-slate-400 text-xs mt-3">
+      Monthly
+  </span>
+
+  <span class="text-limeGreen font-semibold">
+      {{stats.subscriptionTypes.monthly}}
+  </span>
+
+</div>
+
+          <!-- Annual Bar -->
+        <div class="flex flex-col items-center justify-end w-16 h-full">
+
+  <div
+      class="w-10 bg-limeGreen rounded-md transition-all duration-500"
+      [style.height.%]="annualBarHeight">
+  </div>
+
+  <span class="text-slate-400 text-xs mt-3">
+      Annual
+  </span>
+
+  <span class="text-limeGreen font-semibold">
+      {{stats.subscriptionTypes.annual}}
+  </span>
+
+</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

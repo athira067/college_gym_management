@@ -8,11 +8,12 @@ import { Component, OnInit } from '@angular/core';
 export class WelcomeBannerComponent implements OnInit {
 
   userName: string = '';
+  userStatus: string = '';
 
   ngOnInit(): void {
 
-    this.userName =
-      localStorage.getItem('userName') || '';
+    this.userName = localStorage.getItem('userName') || '';
+    this.userStatus = localStorage.getItem('userStatus') || '';
 
     console.log(
       'Logged In User:',

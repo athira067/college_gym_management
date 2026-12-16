@@ -70,7 +70,16 @@ export class ReportsComponent implements OnInit {
     console.log(data);
 
     this.reports = data;
+this.reports = data.map(item => ({
 
+  ...item,
+
+  paymentStatus:
+    item.amountPaid > 0
+      ? 'Paid'
+      : 'Pending'
+
+}));
     this.applyFilters();
 
     setTimeout(() => {

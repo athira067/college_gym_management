@@ -308,6 +308,113 @@
 				}
 			}
 		},
+		"mfe-pending-subscription": {
+			"projectType": "application",
+			"schematics": {
+				"@schematics/angular:component": {
+					"style": "scss"
+				}
+			},
+			"root": "projects/mfe-pending-subscription",
+			"sourceRoot": "projects/mfe-pending-subscription/src",
+			"prefix": "app",
+			"architect": {
+				"build": {
+					"builder": "ngx-build-plus:browser",
+					"options": {
+						"outputPath": "dist/mfe-pending-subscription",
+						"index": "projects/mfe-pending-subscription/src/index.html",
+						"main": "projects/mfe-pending-subscription/src/main.ts",
+						"polyfills": [
+							"zone.js"
+						],
+						"tsConfig": "projects/mfe-pending-subscription/tsconfig.app.json",
+						"inlineStyleLanguage": "scss",
+						"assets": [
+							"projects/mfe-pending-subscription/src/favicon.ico",
+							"projects/mfe-pending-subscription/src/assets"
+						],
+						"styles": [
+							"projects/mfe-pending-subscription/src/style.scss"
+						],
+						"scripts": [],
+						"extraWebpackConfig": "projects/mfe-pending-subscription/webpack.config.js",
+						"commonChunk": false
+					},
+					"configurations": {
+						"production": {
+							"budgets": [
+								{
+									"type": "initial",
+									"maximumWarning": "500kb",
+									"maximumError": "1mb"
+								},
+								{
+									"type": "anyComponentStyle",
+									"maximumWarning": "2kb",
+									"maximumError": "4kb"
+								}
+							],
+							"outputHashing": "all",
+							"extraWebpackConfig": "projects/mfe-pending-subscription/webpack.prod.config.js"
+						},
+						"development": {
+							"buildOptimizer": false,
+							"optimization": false,
+							"vendorChunk": true,
+							"extractLicenses": false,
+							"sourceMap": true,
+							"namedChunks": true
+						}
+					},
+					"defaultConfiguration": "production"
+				},
+				"serve": {
+					"builder": "ngx-build-plus:dev-server",
+					"configurations": {
+						"production": {
+							"browserTarget": "mfe-pending-subscription:build:production",
+							"extraWebpackConfig": "projects/mfe-pending-subscription/webpack.prod.config.js"
+						},
+						"development": {
+							"browserTarget": "mfe-pending-subscription:build:development"
+						}
+					},
+					"defaultConfiguration": "development",
+					"options": {
+						"port": 4202,
+						"publicHost": "http://localhost:4202",
+						"extraWebpackConfig": "projects/mfe-pending-subscription/webpack.config.js"
+					}
+				},
+				"extract-i18n": {
+					"builder": "ngx-build-plus:extract-i18n",
+					"options": {
+						"browserTarget": "mfe-pending-subscription:build",
+						"extraWebpackConfig": "projects/mfe-pending-subscription/webpack.config.js"
+					}
+				},
+				"test": {
+					"builder": "@angular-devkit/build-angular:karma",
+					"options": {
+						"polyfills": [
+							"zone.js",
+							"zone.js/testing"
+						],
+						"tsConfig": "projects/mfe-pending-subscription/tsconfig.spec.json",
+						"inlineStyleLanguage": "scss",
+						"assets": [
+							"projects/mfe-pending-subscription/src/favicon.ico",
+							"projects/mfe-pending-subscription/src/assets"
+						],
+						"styles": [
+							"projects/mfe-pending-subscription/src/style.scss"
+						],
+						"scripts": []
+					}
+				}
+			}
+		},
 		"mfe-admin": {
 			"projectType": "application",
 			"schematics": {

@@ -14,11 +14,11 @@
       <!-- STATS -->
       <div class="grid grid-cols-4 gap-3 mt-3">
 
-        <app-stat-card
-          title="CURRENTLY INSIDE"
-          value="18"
-          icon="activity">
-        </app-stat-card>
+       <app-stat-card
+  title="CURRENTLY INSIDE"
+  [value]="currentlyInside"
+  icon="activity">
+</app-stat-card>
 
         <app-stat-card
   title="TOTAL VISITS"
@@ -43,17 +43,27 @@
       <!-- LOWER SECTION -->
       <div class="grid grid-cols-12 gap-3 mt-2 h-[44vh]">
 
-        <!-- CHART -->
-        <div class="col-span-8 h-full">
-          <app-weekly-chart></app-weekly-chart>
-        </div>
+      <!-- CHART -->
+<div
+  [ngClass]="{
+    'col-span-8': userStatus === 'ACTIVE',
+    'col-span-12': userStatus !== 'ACTIVE'
+  }"
+  class="h-full">
 
-        <!-- MEMBERSHIP CARD -->
-        <!-- MEMBERSHIP CARD -->
-<div class="col-span-4 h-full">
+  <app-weekly-chart></app-weekly-chart>
+
+</div>
+
+<!-- MEMBERSHIP CARD -->
+<div
+  class="col-span-4 h-full"
+  *ngIf="userStatus === 'ACTIVE'">
+
   <app-membership-card
     [subscription]="subscription">
   </app-membership-card>
+
 </div>
       </div>
 

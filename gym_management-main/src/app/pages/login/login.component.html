@@ -90,6 +90,37 @@
           <div class="text-center text-[#9CA3AF] text-xs leading-snug">
             Check your email for the 4-digit code and enter it here to continue.
           </div>
+<div class="text-center mt-2">
+
+
+
+  <!-- Timer -->
+  <p *ngIf="!otpExpired" class="text-xs text-[#9CA3AF]">
+    OTP expires in
+    <span class="text-[#9BE31C] font-bold">
+      {{ formattedTime }}
+    </span>
+  </p>
+
+  <!-- Expired -->
+  <div *ngIf="otpExpired">
+
+    <p class="text-red-400 text-xs font-semibold mb-2">
+      OTP expired.
+    </p>
+
+    <button
+      (click)="resendOtp()"
+      class="text-[#9BE31C] font-semibold text-sm hover:underline">
+
+      Resend OTP
+
+    </button>
+
+  </div>
+
+</div>
+
 
           <div class="text-center pt-2">
             <button
@@ -97,7 +128,7 @@
               (click)="backToEmail()"
               class="text-xs text-[#9BE31C] hover:text-[#b7ff4c] transition font-semibold"
             >
-              ← Back to email
+              ← Back to login
             </button>
           </div>
         </div>

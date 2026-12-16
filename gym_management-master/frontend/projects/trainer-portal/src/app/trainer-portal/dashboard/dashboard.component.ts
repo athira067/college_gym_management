@@ -62,22 +62,41 @@ export class DashboardComponent implements OnInit {
   }
 
   onCheckIn(): void {
-    this.clearMessages();
-    if (!this.memberIdInput.trim()) {
-      this.checkInMessage = 'Please enter a valid Member ID';
-      this.checkInSuccess = false;
-      return;
-    }
 
-    this.dashboardService.checkIn(this.memberIdInput.trim()).subscribe(res => {
-      this.checkInMessage = res.message;
-      this.checkInSuccess = res.success;
-      if (res.success) {
-        this.memberIdInput = '';
-        this.loadData();
-      }
-    });
+  this.clearMessages();
+
+  if (!this.memberIdInput.trim()) {
+    this.checkInMessage = 'Please enter a valid Member ID';
+    this.checkInSuccess = false;
+    return;
   }
+
+  this.dashboardService.checkIn(this.memberIdInput.trim()).subscribe({
+
+next: (res) => {
+
+  this.checkInMessage = res.message;
+
+  this.checkInSuccess = res.success !== false;
+
+  if (this.checkInSuccess) {
+    this.memberIdInput = '';
+    this.loadData();
+  }
+},
+
+  error: (err) => {
+
+    console.log("CHECKIN ERROR =", err);
+
+    this.checkInSuccess = false;
+
+    this.checkInMessage =
+      err.error?.message ||
+      "ALREADY USED GYM TODAY";
+  }
+});
+}
 
   onCheckOut(): void {
     this.clearMessages();
