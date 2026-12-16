@@ -1,0 +1,1 @@
+{"options":{"validator":{"$jsonSchema":{"bsonType":"object","required":["userId","subscriptionId","installmentMonth","installmentYear","amount","dueDate","installmentStatus","gymAccess","createdAt"]}}},"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"82cfec513c474602956b274ee3c77041","collectionName":"installments","type":"collection"}
